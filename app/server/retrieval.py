@@ -6,8 +6,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 from .schemas import Passage, RetrievalResult
 
-
-# load and validate passages from json corpus
+# load and validate passages from the json corpus
 def load_corpus(path: str) -> list[Passage]:
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
@@ -15,7 +14,7 @@ def load_corpus(path: str) -> list[Passage]:
     # convert corpus entries into typed passage objects
     passages = [Passage.model_validate(p) for p in data]
 
-    # reject an empty corpus
+    # reject empty corpus
     if not passages:
         raise ValueError("Corpus is empty")
 
@@ -39,7 +38,10 @@ class LexicalRetriever:
             lowercase=True,
             stop_words="english",
             ngram_range=(1, 2),
-            token_pattern=r"(?u)\b[\w#.-]+\b"
+
+            # token_pattern v1 : r"(?u)\b[\w#.-]+\b"
+            # to preserve programming language names like c++ and c#
+            token_pattern=r"(?u)\b\w+(?:\+\+|#)|\b[\w#.-]+\b"
         )
 
         # combine passage titles, sections, and text for retrieval
@@ -58,14 +60,14 @@ class LexicalRetriever:
         k: int = 3
     ) -> list[RetrievalResult]:
 
-        # return no results for non-positive retrieval count
+        # return no results for a nonpositive retrieval count
         if k <= 0:
             return []
 
-        # transform query using existing corpus vocabulary
+        # transform the query using existing corpus vocabulary
         query_vector = self.vectorizer.transform([query])
 
-        # calculate similarity between query and each passage
+        # calculate similarity between the query and each passage
         scores = cosine_similarity(
             query_vector,
             self.sparse_matrix
@@ -74,7 +76,7 @@ class LexicalRetriever:
         # sort passage indices by descending similarity score
         order = np.argsort(scores)[::-1]
 
-        # return top k passages with positive similarity scores
+        # return the top k passages with positive similarity scores
         return [
             RetrievalResult(
                 passage=self.passages[index],
