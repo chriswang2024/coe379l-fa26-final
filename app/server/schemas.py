@@ -13,6 +13,12 @@ class Passage(BaseModel):
     text: str
 
 
+# retrieved passage with its similarity score
+class RetrievalResult(BaseModel):
+    passage: Passage
+    score: float
+
+
 # question received from UI
 class ChatRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
