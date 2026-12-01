@@ -235,7 +235,7 @@
     "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
     "section": "Architecture and Data Flow",
     "source": "project",
-    "text": "The planned COE 379L portfolio assistant combines a Python backend, retrieval tools, a language model and a Lean validator. The design has the server track retrieved passage IDs and check the model’s proposed citations against them. The integration specification uses those IDs for internal checking and defines a plain-text browser reply; it does not specify displaying citations to visitors."
+    "text": "The planned COE 379L portfolio assistant combines a Python backend, retrieval tools, a language model and a Lean validator. The design has the server track retrieved passage IDs and check the model’s proposed citations against them. The integration specification uses those IDs for internal checking and defines a plain-text browser reply."
   },
   {
     "id": "project.evidence-backed-portfolio-assistant.lean-validator",
