@@ -4,6 +4,5 @@ pydantic>=2,<3
 numpy
 scikit-learn
 openai
-python-dotenv
 pytest
 httpx
