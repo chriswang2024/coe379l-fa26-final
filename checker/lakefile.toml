@@ -1,0 +1,10 @@
+name = "portfolio_checker"
+version = "0.1.0"
+defaultTargets = ["portfolio_checker"]
+
+[[lean_lib]]
+name = "Policy"
+
+[[lean_exe]]
+name = "portfolio_checker"
+root = "Main"

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic>=2,<3
+numpy
+scikit-learn
+openai
+pytest
+httpx
