@@ -1,150 +1,689 @@
 [
   {
-    "id": "coursework.ece302.circuits",
-    "title": "ECE 302: Introduction to Electrical Engineering",
-    "section": "Course Content",
+    "id": "coursework.ece316.lab2-mux-modeling",
+    "title": "ECE 316: Digital Logic Design",
+    "section": "Multiplexer Modeling",
     "source": "coursework",
-    "text": "In Fall 2024, Chris studied introductory circuit analysis in ECE 302 at UT Austin. The syllabus covers Kirchhoff’s laws, node analysis, superposition and Thevenin equivalents, op-amps, capacitors, MOSFETs, frequency-domain analysis, complex impedance and Fourier series."
-  },
-  {
-    "id": "coursework.ece302.measurement",
-    "title": "ECE 302: Introduction to Electrical Engineering",
-    "section": "MOSFET Lab",
-    "source": "coursework",
-    "text": "An ECE 302 MOSFET lab compared drain current across a range of gate voltages. The post-lab calculations estimated a 1.42 V threshold voltage and 9.38 mS transconductance; these are reported estimates."
-  },
-  {
-    "id": "coursework.ece302.pcb",
-    "title": "ECE 302: Introduction to Electrical Engineering",
-    "section": "PCB Design Files",
-    "source": "coursework",
-    "text": "An ECE 302 lab board design associated with Chris includes a KiCad schematic, PCB layout, and exported Gerber and drill files. The available evidence does not establish who performed each design step or whether the board was fabricated."
-  },
-  {
-    "id": "coursework.ece306.assembly",
-    "title": "ECE 306: Introduction to Computing",
-    "section": "LC-3 Assembly",
-    "source": "coursework",
-    "text": "In Fall 2024 ECE 306 work, Chris wrote LC-3 assembly programs using registers, masking, branching and memory access. One program adds two packed two’s-complement values and checks overflow; another sorts values in ascending order and invokes a comparison subroutine."
-  },
-  {
-    "id": "coursework.ece306.interrupts",
-    "title": "ECE 306: Introduction to Computing",
-    "section": "Interrupts and System Programming",
-    "source": "coursework",
-    "text": "Chris’s ECE 306 Lab 5 assembly implementation sets up a keyboard interrupt vector and interrupt enable, a system stack, and a return to user mode. A final demonstration result has not been established."
-  },
-  {
-    "id": "coursework.ece312h.matrices",
-    "title": "ECE 312H: Software Design and Implementation I",
-    "section": "Matrix Operations",
-    "source": "coursework",
-    "text": "In Spring 2025 ECE 312H, Chris wrote C-style code for multiplying matrices both as row-major arrays and as dynamically allocated pointer arrays. The same assignment file creates a submatrix by excluding a selected row and column. The code documents pointer indexing and dynamic allocation."
-  },
-  {
-    "id": "coursework.ece312h.queue",
-    "title": "ECE 312H: Software Design and Implementation I",
-    "section": "Queue Data Structure",
-    "source": "coursework",
-    "text": "Chris’s ECE 312H queue implementation uses dynamic memory for an integer queue and includes operations to duplicate, enqueue, dequeue, reverse, combine and free queues."
-  },
-  {
-    "id": "coursework.ece312h.interpreter",
-    "title": "ECE 312H: Software Design and Implementation I",
-    "section": "Interpreter",
-    "source": "coursework",
-    "text": "For an ECE 312H programming assignment, Chris wrote a C++ interpreter for a small language with text, output, variable and assignment commands. His implementation parses commands, stores variables in a map and evaluates prefix expressions."
-  },
-  {
-    "id": "coursework.ece319h.traffic-fsm",
-    "title": "ECE 319H: Introduction to Embedded Systems",
-    "section": "Traffic Light Controller",
-    "source": "coursework",
-    "text": "In Spring 2025 ECE 319H, Chris and a lab partner wrote C code for an MSPM0 traffic-light controller. Their design defines a 13-state, pointer-based finite state machine with westbound, southbound and pedestrian signals and configures GPIO for LED outputs and switch inputs. Their individual contributions are not specified."
-  },
-  {
-    "id": "coursework.ece319h.sensor",
-    "title": "ECE 319H: Introduction to Embedded Systems",
-    "section": "Analog Sensor and Communication Labs",
-    "source": "coursework",
-    "text": "Chris and a lab partner’s ECE 319H lab code uses an MSPM0G3507, a slide potentiometer read through a 12-bit ADC, and an ST7735 display. A later joint lab design includes infrared transmission and UART reception using a FIFO queue. Individual contributions and hardware validation results have not been established."
+    "text": "In ECE 316 Lab 2, Chris and a lab partner built a 4-to-1 multiplexer in both structural and behavioral Verilog. Each version has its own testbench and simulation waveform, and the report includes a truth table and the sum-of-products expression for the multiplexer."
   },
   {
     "id": "coursework.ece316.lab3-fpga-combinational",
     "title": "ECE 316: Digital Logic Design",
     "section": "FPGA Combinational Logic",
     "source": "coursework",
-    "text": "In ECE 316, Chris and a lab partner documented a BCD-to-seven-segment decoder for the Basys 3 FPGA. Their report includes a truth table, minimized equations, structural Verilog, a testbench stepping through all 16 input combinations, simulation waveforms and pin constraints."
+    "text": "In ECE 316 Lab 3, Chris and a lab partner designed a BCD-to-seven-segment decoder for the Basys 3 FPGA. Their report gives a 16-row truth table over the four BCD input bits and a structural Verilog implementation built from gate primitives, and a companion Karnaugh-map worksheet gives the sum-of-products equations for segments a through g. The testbench steps through all 16 input combinations, and the anode outputs enable a single display digit. The report also includes a structural AND gate with a simulation waveform and a board constraint file mapping switches to an LED."
   },
   {
     "id": "coursework.ece316.lab4-fsm-and-display",
     "title": "ECE 316: Digital Logic Design",
     "section": "Sequential Logic",
     "source": "coursework",
-    "text": "In a joint ECE 316 lab report, Chris and a partner designed clocked Verilog finite state machines, including a flight-attendant call system, a rising-edge detector and a four-digit multiplexed display controller. The report includes Verilog, testbenches and Basys 3 pin constraints."
+    "text": "In ECE 316 Lab 4, Chris and a lab partner designed a flight-attendant call system as a finite state machine, with call and cancel buttons driving a light-state output. They modeled it behaviorally and in dataflow, deriving the next-state logic with a Karnaugh map and Boolean expression for the dataflow version. The lab then extends it with a rising-edge detector, a clock divider and a time-multiplexed state machine that drives a four-digit seven-segment display through hex-to-seven-segment decoders. The report includes testbenches, simulation waveforms and FPGA constraint files."
   },
   {
     "id": "coursework.ece316.lab5-adders-calculator",
     "title": "ECE 316: Digital Logic Design",
     "section": "Adder Design Tradeoffs",
     "source": "coursework",
-    "text": "For an ECE 316 lab, Chris and a partner designed 4-bit ripple-carry and carry-lookahead adders with an enabled result register. Their report calculates critical-path delays of 28 ns and 17 ns respectively, with relative gate areas of 128 and 168. These are hand calculations under the lab’s assumed gate model, not measured hardware timings."
+    "text": "For ECE 316 Lab 5, Chris and a lab partner built a 4-bit ripple-carry adder from full-adder modules and a 4-bit carry-lookahead adder in Verilog, with testbenches and simulation waveforms. The carry-lookahead design uses carry equations and register logic, and the report includes gate-level schematics for both adders. The report's delay calculations give 28 ns for ripple-carry and 17 ns for carry-lookahead, and it concludes that carry-lookahead is faster while ripple-carry uses less area."
+  },
+  {
+    "id": "coursework.ece316.verilog-methods",
+    "title": "ECE 316: Digital Logic Design",
+    "section": "Verilog Modeling and FPGA Constraints",
+    "source": "coursework",
+    "text": "Across ECE 316 Labs 2 through 6, Chris worked on Verilog designs written in structural, dataflow and behavioral modeling styles, with a lab partner on Labs 2 through 5 and alone on Lab 6. The Lab 2 through 5 reports include testbenches and simulation waveforms, and Labs 3 through 6 also include FPGA board constraint files that map design signals to Basys 3 pins."
+  },
+  {
+    "id": "coursework.ece316.course-overview",
+    "title": "ECE 316: Digital Logic Design",
+    "section": "Lab Sequence",
+    "source": "coursework",
+    "text": "Chris's Fall 2026 ECE 316 Digital Logic Design labs, Labs 2 through 6, progress from a 4-to-1 multiplexer and a BCD-to-seven-segment decoder to finite state machines, ripple-carry and carry-lookahead adders, and a programmable FPGA stopwatch/timer. Labs 2 through 5 were completed with a lab partner, and Lab 6 was completed individually."
+  },
+  {
+    "id": "project.stopwatch-timer-basys3.overview",
+    "title": "Programmable Stopwatch/Timer on Basys 3 (ECE 316 Lab 6)",
+    "section": "Implementation",
+    "source": "project",
+    "text": "Chris completed ECE 316 Lab 6 individually, designing a programmable stopwatch/timer for the Basys 3 FPGA. The design pairs a data path with a controller finite state machine, a BCD countdown counter and a multiplexed seven-segment display driver. Mode 00 counts up from 00.00, mode 01 counts down from 99.99, and a mode with the high bit set loads a preset in the thousands and hundreds digits, with the low bit setting direction. The report includes a high-level state machine and data path and controller diagrams."
+  },
+  {
+    "id": "project.stopwatch-timer-basys3.debounce-and-clocking",
+    "title": "Programmable Stopwatch/Timer on Basys 3 (ECE 316 Lab 6)",
+    "section": "Input and timing design",
+    "source": "project",
+    "text": "In Chris's ECE 316 Lab 6 stopwatch/timer, debounce modules condition the start/stop and reset push-button inputs before they reach the timer controller and counter. A clock divider generates separate 10 ms counting and 1 ms display-scanning clocks from the 100 MHz board clock, and a seven-segment driver converts the BCD count into digit patterns for the multiplexed display."
   },
   {
     "id": "coursework.ece333t.task-force-contribution",
     "title": "ECE 333T: Engineering Communication",
     "section": "Stakeholder Deliberation",
     "source": "coursework",
-    "text": "In an ECE 333T classroom task-force simulation on AI-enabled campus surveillance, Chris represented a faculty perspective. His reflection says he proposed privacy safeguards against routine tracking, use in hiring, surveillance inside individual faculty offices and collection of intellectual property; he also helped the group discuss evidence review and oversight of a limited pilot."
+    "text": "In ECE 333T, Chris represented the faculty stakeholder on a classroom task force evaluating an AI-Enabled Smart Campus Initiative. He proposed privacy protections that bar AI-assisted surveillance from hiring decisions, routine tracking of people, use in individual faculty offices and collection of intellectual property, and the committee included them in its final recommendation. He questioned a full ban on facial recognition and automated license plate readers, and the recommendation instead called for evidence review and oversight of a limited pilot."
   },
   {
-    "id": "coursework.ugs104.seminar-lesson-plan",
-    "title": "UGS 104: FIG/TrIG Peer Mentor Preparation Course",
-    "section": "Seminar Planning",
+    "id": "coursework.ece333t.course-overview",
+    "title": "ECE 333T: Engineering Communication",
+    "section": "Course Structure",
     "source": "coursework",
-    "text": "In Spring 2026, Chris developed a proposed 50-minute peer-mentor seminar on internships and career fairs. The plan covered recruiting timelines, Engineering Expo preparation and job boards, with a paired activity for students to practice and give feedback on elevator pitches."
+    "text": "Chris is taking ECE 333T, Engineering Communication, this fall. The course trains audience-adapted technical writing, reflection and revision, teamwork, persuasive pitches and proposals, and ethical analysis of engineering problems. Grades are weighted toward participation (30%), engineering in context (25%), professional development (25%), strategic communication (15%) and writing exercises (5%). The engineering proposal is the final major project, due December 11, 2026, and it cannot be revised after grading."
   },
   {
-    "id": "coursework.math2318.gen-ed-assessment",
-    "title": "MATH 2318: Linear Algebra",
-    "section": "Linear Transformation Assessment",
+    "id": "coursework.ece333t.annotated-bibliography",
+    "title": "ECE 333T: Engineering Communication",
+    "section": "Annotated Bibliography",
     "source": "coursework",
-    "text": "In a MATH 2318 assessment, Chris analyzed the transformation T(A) = BA − AB on 2-by-2 matrices. His work checks linearity, derives a basis for the kernel, constructs a preimage to demonstrate range membership and gives a counterexample to show the transformation is not one-to-one."
+    "text": "For ECE 333T, Chris wrote an annotated bibliography with three sources for his Clear Lake water-loss proposal: Fan, Tariq and Zayed's 2022 review of acoustic leak detection approaches in Automation in Construction, the Texas Water Development Board's water loss dashboard, and Nikoloska et al.'s 2020 account of Sydney Water's acoustic monitoring. Each annotation assesses the source's credibility and explains its relevance to Clear Lake. The assignment was due November 6, 2026."
   },
   {
-    "id": "coursework.ece125s.internship-credit",
-    "title": "ECE 125S: Internship in Electrical and Computer Engineering",
-    "section": "Internship Credit",
+    "id": "coursework.ece333t.source-evaluation",
+    "title": "ECE 333T: Engineering Communication",
+    "section": "Source Evaluation and Citation Mapping",
     "source": "coursework",
-    "text": "Chris’s summer 2026 Celanese internship was associated with ECE 125S, which required a technical report connecting internship work to electrical and computer engineering coursework. Report submission and course credit have not been confirmed."
+    "text": "For the same ECE 333T proposal, Chris completed a source-evaluation worksheet on a 2022 review of acoustic leak detection methods, a citation-mapping activity on fiber-optic vibration sensing for pipeline leaks with an IEEE reference, and a reverse outline of a Sydney Water acoustic-monitoring article. These activities trace how each source supports its claims and whether it could inform the proposal's technical approach."
   },
   {
-    "id": "coursework.ece411.rlc",
-    "title": "ECE 411: Circuit Theory",
-    "section": "Transient Circuit Labs",
+    "id": "coursework.ece333t.career-preparation",
+    "title": "ECE 333T: Engineering Communication",
+    "section": "Career Preparation",
     "source": "coursework",
-    "text": "In a Fall 2025 ECE 411 lab, recorded RLC transient observations compared a 2-kilohm case described as overdamped with 510-ohm and 100-ohm cases described as underdamped. The lower resistance showed more oscillation. Individual contributions to the lab record are not specified."
+    "text": "In fall 2026 Chris attended the UT Engineering Expo, where he became more comfortable with professional networking and learned about patent-law careers. He planned to follow up with three law firms that require a technical writing sample for their online applications. For ECE 333T, he also drafted two elevator pitches, one for technical engineering roles and one for intellectual property and patent-law roles; both remain drafts."
   },
   {
-    "id": "coursework.ece411.filters",
-    "title": "ECE 411: Circuit Theory",
-    "section": "Filter Frequency Response",
+    "id": "coursework.ece333t.writing-center-review",
+    "title": "ECE 333T: Engineering Communication",
+    "section": "Writing Center Review",
     "source": "coursework",
-    "text": "An ECE 411 filter lab record tabulates output voltages and gain across frequencies from 10 Hz to 10 kHz. For the low-pass configuration, it reports 75 mV output at the calculated 79.58 Hz cutoff with a 100 mV reference input, versus an expected 70.7 mV; a second set of readings shows the contrasting high-pass response."
+    "text": "For an ECE 333T outside-reader assignment, Chris met with a University Writing Center consultant for feedback on his résumé and cover letter. The consultant recommended a master résumé with expanded bullets for each role, which can be copied and tailored to specific opportunities. Chris values this kind of review from someone who sees professional materials objectively, without a close personal relationship to the writer."
+  },
+  {
+    "id": "coursework.ece333t.executive-pitch",
+    "title": "ECE 333T: Engineering Communication",
+    "section": "Executive Pitch Assignment",
+    "source": "coursework",
+    "text": "ECE 333T's NVIDIA product executive pitch assignment asks a team of about five engineers to deliver a 7 to 8 minute pitch with 6 to 8 content slides, assuming a $5M development budget and a pilot within 12 months. A pitch-ideas deck lists three candidate concepts: a browser-based robotics teaching lab, a camera-based pedestrian-safety monitoring system and a rural power-line hazard monitoring system."
   },
   {
     "id": "coursework.ece351k.review",
     "title": "ECE 351K: Probability and Random Processes",
     "section": "Probability Foundations",
     "source": "coursework",
-    "text": "Chris studied probability in ECE 351K in Fall 2026. Course topics included probability axioms, conditional probability, Bayes’ rule, independence, counting, discrete random variables, expectation, variance and joint distributions."
+    "text": "Chris is taking ECE 351K, Probability and Random Processes, this fall. The course covers probability axioms, counting, conditional probability and Bayes' rule, independence, discrete and continuous random variables, expectation and variance, joint and conditional distributions, and sums of random variables. Chris authored cheat sheets for both midterms: the MT1 sheet covers axioms and set properties, conditional probability and Bayes' rule, independence and network reliability, and combinatorics, while the MT2 sheet covers inclusion-exclusion, conditional probability, independence, counting and later continuous-distribution material."
+  },
+  {
+    "id": "coursework.ece351k.bayes-worked-examples",
+    "title": "ECE 351K: Probability and Random Processes",
+    "section": "Conditional Probability and Bayes' Rule",
+    "source": "coursework",
+    "text": "ECE 351K's third lecture covers conditional probability and Bayes' rule, and the Homework 2 and Homework 3 problem sets practice these tools. Chris's MT1 cheat sheet condenses them into a reference that includes the law of total probability, Bayes' rule and the base-rate shortcut for diagnostic testing."
+  },
+  {
+    "id": "coursework.ece351k.continuous-distributions-and-bounds",
+    "title": "ECE 351K: Probability and Random Processes",
+    "section": "Continuous Distributions",
+    "source": "coursework",
+    "text": "Later problem sets in ECE 351K's Fall 2026 course (Homework 6, 8 and 9) extend probability to continuous random variables. The course lectures on this material cover continuous random variables, the normal random variable, conditional and joint PDFs, and functions and sums of random variables."
+  },
+  {
+    "id": "project.steam-day-escape-room.overview",
+    "title": "STEAM Day Escape Room (Celanese)",
+    "section": "Overview",
+    "source": "project",
+    "text": "During his July 2026 Celanese internship, Chris designed and built an Arduino Uno escape room for the company's STEAM Day, where children worked through interactive puzzles to unlock a prize box. His résumé lists four puzzles, including a Morse-code LED cipher, a button-driven Simon Says-style game and a temperature-sensor puzzle, run in rotating 15-minute sessions for about 60 participants. His ECE 333T audience-discussion posts describe the Morse-code, Simon Says and temperature-sensor puzzles."
+  },
+  {
+    "id": "project.steam-day-escape-room.software-and-vision",
+    "title": "STEAM Day Escape Room (Celanese)",
+    "section": "Software and Computer Vision",
+    "source": "project",
+    "text": "For the Celanese escape room, Chris combined Arduino C++ firmware with Python. His résumé describes streaming temperature-sensor readings to a live Python display over pySerial, and a computer-vision puzzle that used MediaPipe Face Mesh to detect a player's facial expression before the game advanced. The stack was Arduino Uno, C++, Python and MediaPipe."
+  },
+  {
+    "id": "project.acoustic-leak-detection-proposal.topic-selection",
+    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
+    "section": "Topic Selection",
+    "source": "project",
+    "text": "For the ECE 333T engineering proposal, Chris identified three local problems that electrical and computer engineering could address: underground water-main leaks in Clear Lake, traffic-signal delays affecting CapMetro buses, and charging electric micromobility devices in UT residence halls. He chose Clear Lake's underground water-main leaks, which the Clear Lake City Water Authority reported at about 373 million gallons of loss in 2024, and named Fan, Tariq and Zayed's 2022 review of acoustic leak detection as his preliminary source."
+  },
+  {
+    "id": "project.acoustic-leak-detection-proposal.problem-and-audience",
+    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
+    "section": "Problem and Audience",
+    "source": "project",
+    "text": "Chris's ECE 333T engineering proposal on acoustic leak detection for water mains in Clear Lake is addressed to the Clear Lake City Water Authority Board of Directors. The draft argues that undetected underground leaks cause service disruptions, higher costs and property damage, and it asks the board to evaluate and authorize funding for a six-month pilot of acoustic leak-detection sensors. The final submission is due December 11, 2026."
+  },
+  {
+    "id": "project.acoustic-leak-detection-proposal.water-loss",
+    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
+    "section": "Evidence and Scope",
+    "source": "project",
+    "text": "In his ECE 333T proposal, Chris cites Texas Water Development Board audit data for the Clear Lake City Water Authority: 372,915,031 gallons of 2024 water loss, or 12.75% of system input, including about 213.9 million gallons of unreported loss that has not been located. He uses these figures to define the problem the pilot would address, not to claim savings. The proposal treats the pilot as a test of whether acoustic sensors can find part of that unreported loss."
+  },
+  {
+    "id": "project.acoustic-leak-detection-proposal.rationale-and-limitations",
+    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
+    "section": "Evaluation and Limitations",
+    "source": "project",
+    "text": "Chris's proposal compares an acoustic sensor pilot with reactive maintenance, which waits for leaks to surface, and with periodic field surveys, which need more labor and can miss leaks that develop between visits. It also identifies limitations the pilot should test, including false positives from external noise, alerts that crews cannot pinpoint, and whether fixed monitoring or periodic surveys suit the rate of new leaks. The pilot is proposed, not implemented."
+  },
+  {
+    "id": "project.acoustic-leak-detection-proposal.technical-approach",
+    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
+    "section": "Acoustic Sensing Approach",
+    "source": "project",
+    "text": "The proposal describes acoustic loggers attached to valves or hydrants that record vibration during a quiet overnight window and transmit recordings to analysis software. Software uses acoustic correlation between two loggers to estimate a leak's distance and direction. Chris created a visual, adapted from a Sydney Water example, showing an estimated leak 123.6 m from one logger and 45.5 m from the other. The draft recommends the Ovarro Enigma5M with Atrium software for metal mains and the Enigma5HyQ for plastic or large-diameter mains, pending vendor quotes."
+  },
+  {
+    "id": "project.acoustic-leak-detection-proposal.prior-deployments",
+    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
+    "section": "Prior Deployment Evidence",
+    "source": "project",
+    "text": "The proposal summarizes prior acoustic-monitoring results from other utilities. Sydney Water deployed 204 loggers across five urban areas, flagging 35 potential leaks, of which 21 were verified and repaired. In Duarte, California, an acoustic sensor network identified 20 leaks across 49 investigated locations, with field crews averaging about 5 labor-hours per leak. These are results reported by the cited studies, not measurements Chris made."
+  },
+  {
+    "id": "project.acoustic-leak-detection-proposal.pilot-plan",
+    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
+    "section": "Pilot Plan and Evaluation",
+    "source": "project",
+    "text": "The proposed six-month pilot has three phases: preparation, when staff select mains and request vendor quotes; deployment and operation, when logger pairs record overnight and crews investigate alerts; and evaluation in the final month. The draft proposes evaluating leaks fixed and water saved, comparison with the existing leak detection program, operating expenditure saved, investigation yield and false-positive rate, and capital and operating costs. The pilot is planned work."
+  },
+  {
+    "id": "project.acoustic-leak-detection-proposal.sources-and-outline",
+    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
+    "section": "Outline and References",
+    "source": "project",
+    "text": "Chris's proposal outline is organized into sections on the problem and context, the existing system and technical need, the proposed acoustic sensor network, rationale and limitations, testing and implementation, and the conclusion. The draft's references draw on Texas Water Development Board water-loss data, a Sydney Water acoustic-monitoring report, a California Energy Commission study, Fan, Tariq and Zayed's review, and the Ovarro Enigma5 user manual. The outline was due November 13, 2026."
+  },
+  {
+    "id": "professional_experience.ece-tutor.overview",
+    "title": "UT Austin ECE Tutor",
+    "section": "Honors Course Tutoring",
+    "source": "professional_experience",
+    "text": "From January through May 2026, Chris served as an ECE tutor in the Chandra Department of Electrical and Computer Engineering at UT Austin, assisting about 30 students. His résumé lists tutoring in C programming, ARM assembly, embedded systems and KiCad PCB design for the Embedded Systems Honors and Software Design and Implementation I Honors courses."
+  },
+  {
+    "id": "leadership_and_service.fig-mentor.overview",
+    "title": "UT Austin ECE Resistance FIG Peer Mentor",
+    "section": "Mentoring",
+    "source": "leadership_and_service",
+    "text": "Since fall 2026, Chris has served as a peer mentor for the ECE Resistance First-Year Interest Group at UT Austin, a pass/fail seminar that meets Wednesdays from 1 to 2 p.m. His résumé lists facilitating weekly seminars for about 20 first-year students. He plans and leads presentations, tours and activities that help new ECE students use campus resources, register for courses and build professional skills."
+  },
+  {
+    "id": "leadership_and_service.fig-mentor.expo-and-careers",
+    "title": "UT Austin ECE Resistance FIG Peer Mentor",
+    "section": "Career Preparation",
+    "source": "leadership_and_service",
+    "text": "For his ECE Resistance FIG seminar in fall 2026, Chris prepared a session on Engineering Expo, internships and jobs covering résumés, elevator pitches, dress and researching target employers. Several mentees asked him for résumé reviews, and some later told him they had used his advice."
+  },
+  {
+    "id": "leadership_and_service.fig-mentor.housing-and-resources",
+    "title": "UT Austin ECE Resistance FIG Peer Mentor",
+    "section": "Student Resources",
+    "source": "leadership_and_service",
+    "text": "Chris's FIG presentations covered student housing, study abroad and health and wellness resources. His housing session compared on-campus and off-campus options, including contract length and billing, and covered West Campus leasing, red flags to watch for in a lease and subletting. His study-abroad session compared Maymester, summer and fall or spring programs, with application deadlines and scholarships."
+  },
+  {
+    "id": "leadership_and_service.fig-mentor.community-building",
+    "title": "UT Austin ECE Resistance FIG Peer Mentor",
+    "section": "Community Building and Adaptability",
+    "source": "leadership_and_service",
+    "text": "Chris facilitated presentations, campus tours and study sessions for his FIG in fall 2026. He worked through practice problems with mentees and set up study days before midterms, since most of his mentees took exams in the same weeks. When a health and safety presentation fell the day before two midterms, he rescheduled it, and he plans to learn exam dates earlier next year."
+  },
+  {
+    "id": "leadership_and_service.fig-mentor.inventionworks-tour",
+    "title": "UT Austin ECE Resistance FIG Peer Mentor",
+    "section": "Facility Tour Guide",
+    "source": "leadership_and_service",
+    "text": "For his FIG's Texas Inventionworks tour, Chris authored a tour guide to the student-managed fabrication and design hub at UT Austin. The guide covers the facility's mission and resources, then gives a level-by-level route from the entry space and garage through the 3D printers, laser cutters, CNC machine shop and additive manufacturing area. It was prepared for the mentor seminar's Week 7 tour session."
+  },
+  {
+    "id": "leadership_and_service.fig-mentor.health-and-registration",
+    "title": "UT Austin ECE Resistance FIG Peer Mentor",
+    "section": "Health, Registration and Safety",
+    "source": "leadership_and_service",
+    "text": "Chris's FIG seminar sessions in fall 2026 included registration and safety tips, externships and Q-drops, and health and wellness resources. One session explained the academic Q-drop deadline and its effect on transcripts and financial aid, and another introduced University Health Services, its $15 office-visit fee and its 24/7 nurse advice line."
+  },
+  {
+    "id": "coursework.ugs104.seminar-lesson-plan",
+    "title": "UGS 104: FIG/TrIG Peer Mentor Preparation Course",
+    "section": "Seminar Planning",
+    "source": "coursework",
+    "text": "For UGS 104 in Spring 2026, Chris drafted a 50-minute seminar track on internships and career fairs, planned for week 3 of a fall first-year interest group. The learning objectives cover internship timelines and platforms, the difference between networking events such as Lobby Days and career fairs, and a career-fair preparation checklist. A paired activity has students write, practice and give feedback on elevator pitches before Engineering Expo. This is a planned seminar, not a delivered one."
   },
   {
     "id": "coursework.m325k.logic",
     "title": "M 325K: Discrete Mathematics",
     "section": "Logic and Proof",
     "source": "coursework",
-    "text": "In a Spring 2026 M 325K homework assignment, Chris constructed propositional truth tables, checked logical equivalence and identified a contradiction, applying symbolic logic in discrete mathematics."
+    "text": "In Spring 2026 M 325K (Discrete Mathematics), Chris completed Homework 3, a typeset logic assignment bearing his name. It translates English statements into symbolic logic, including negations of compound statements, builds truth tables for compound propositions, and verifies the distributive law P and (Q or R) equivalent to (P and Q) or (P and R). The same work shows that (P or Q) and R is not equivalent to either form, and it identifies a compound formula as a contradiction."
+  },
+  {
+    "id": "coursework.m427l.vector-calculus",
+    "title": "M 427L: Multivariable and Vector Calculus",
+    "section": "Vector Review and Dot Products",
+    "source": "coursework",
+    "text": "Chris took M 427L at UT Austin in Spring 2026. His printed HW01 problem set on vector review and dot products, bearing his name, covers distances from points in 3-space, the diagonal of a rectangular box, vector arithmetic and unit vectors, dot products, angles between vectors, perpendicularity tests, and scalar and vector projections."
+  },
+  {
+    "id": "project.pipelined-lc3b-simulator.overview",
+    "title": "Pipelined LC-3b Processor Simulator (ECE 460N)",
+    "section": "Implementation",
+    "source": "project",
+    "text": "For ECE 460N Lab 6 in Spring 2026 (due April 12), Chris's name is on a C-language pipelined LC-3b simulator. The lab documentation specifies a five-stage pipeline (fetch, decode, address generation, memory and store-result) with no data forwarding, dependency stalls, and control instructions resolved in the memory stage followed by a three-cycle bubble. Chris's simulator source implements the FETCH, DE, AGEX and MEM stage functions, while the course provided the shell and the SR stage."
+  },
+  {
+    "id": "project.pipelined-lc3b-simulator.fetch-and-decode",
+    "title": "Pipelined LC-3b Processor Simulator (ECE 460N)",
+    "section": "Fetch and Decode Stages",
+    "source": "project",
+    "text": "In Chris's ECE 460N Lab 6 pipelined LC-3b simulator, the fetch and decode stages check the SR1 and SR2 source registers against destination registers held in the address-generation, memory and store-result stages. A condition-code dependency stall holds branches until condition codes are available, fetch is gated by branch-stall signals, and the AGEX control latch receives control-store bits. These mechanisms implement the dependency handling the lab requires without forwarding."
+  },
+  {
+    "id": "project.pipelined-lc3b-simulator.testing",
+    "title": "Pipelined LC-3b Processor Simulator (ECE 460N)",
+    "section": "Microcode and Testing",
+    "source": "project",
+    "text": "Chris's ECE 460N Lab 6 test materials include a 64-row, 23-column microcode control-store file (ucode6) and his test1 through test3 assembly and object programs, alongside the example0 through example2 samples provided with the lab. The simulator's stall logic covers data dependencies, memory-access stalls and branch control."
+  },
+  {
+    "id": "project.lc3b-simulator-toolchain.overview",
+    "title": "LC-3b Simulators (ECE 460N Labs 2-5)",
+    "section": "Project sequence",
+    "source": "project",
+    "text": "In ECE 460N in Spring 2026, Chris worked through a sequence of LC-3b computer-architecture labs, with simulator code in C, from the Lab 2 simulator through the Lab 5 virtual-memory extension. His name appears on the Lab 2 and Lab 5 simulator sources, and he wrote the readmes documenting the Lab 4 interrupt and exception design and the Lab 5 virtual-memory design. The Lab 6 pipelined simulator is covered separately."
+  },
+  {
+    "id": "project.lc3b-simulator-toolchain.virtual-memory",
+    "title": "LC-3b Simulators (ECE 460N Labs 2-5)",
+    "section": "Virtual memory",
+    "source": "project",
+    "text": "Chris's ECE 460N Lab 5 readme, titled under his name for Spring 2026, describes extending the LC-3b microcoded datapath for virtual-address translation. It documents page-table entry reads and writes, reference and modified bits, translation control, and page-fault and protection exceptions. His Lab 5 simulator source also lists his name."
+  },
+  {
+    "id": "project.lc3b-simulator-toolchain.virtual-memory-states",
+    "title": "LC-3b Simulators (ECE 460N Labs 2-5)",
+    "section": "Translation Microsequence",
+    "source": "project",
+    "text": "Chris's ECE 460N Lab 5 readme adds eight translation states (56 to 63) that capture the virtual address, fetch the page-table entry from the page-table base register, extract the page frame number, set the reference bit and, on writes, the modified bit, write back the entry, and form the physical address. It adds VA, PFN and PTE registers, PTBR-plus-VA and PFN-plus-VA MARMUX inputs, and a microsequencer mux that calls and returns from the sequence. The readme reports 61 states used across Labs 3 to 5."
+  },
+  {
+    "id": "project.lc3b-simulator-toolchain.interrupts-exceptions",
+    "title": "LC-3b Simulators (ECE 460N Labs 2-5)",
+    "section": "Interrupts and Exceptions",
+    "source": "project",
+    "text": "Chris's ECE 460N Lab 4 readme documents his interrupt, exception and return-from-interrupt design for the LC-3b state machine. Interrupt and exception entry pushes PSR and PC onto the supervisor stack, then looks up the vector table at 0x0200 plus the vector shifted left by one. The datapath adds user and supervisor stack pointers, a PSR logic block and an INT/EXC register, and EX_LOGIC detects protection, unaligned-access and unknown-opcode exceptions. Dedicated RTI states handle return from interrupt."
+  },
+  {
+    "id": "coursework.ugs104.career-fair-presentation",
+    "title": "UGS 104: FIG/TrIG Peer Mentor Preparation Course",
+    "section": "Career Fair Presentation",
+    "source": "coursework",
+    "text": "In Spring 2026, Chris gave an in-class talk titled Internship Opportunities: Career Fairs and Engineering Expo for UGS 104, dated February 24, 2026 and limited to 8 minutes. The slides cover career fairs, Engineering Expo, dress code, what to bring, preparation, and an elevator-pitch segment with a 1-to-5 audience rating poll run through Slido. A mentor rubric scored the talk 27 out of 30, praising its scope, practical tips and wrap-up, and suggested more audience interaction, eye contact and fewer disfluencies."
+  },
+  {
+    "id": "coursework.ugs104.student-success-curriculum",
+    "title": "UGS 104: FIG/TrIG Peer Mentor Preparation Course",
+    "section": "Seminar Curriculum Planning",
+    "source": "coursework",
+    "text": "For UGS 104, Chris drafted a 15-track Student Success Playlist for first-year mentees, built from a provided template. Each track lists learning objectives and activities, such as a syllabus scavenger hunt in the introduction, a UT traditions trivia game, an office-hours schedule and a HornsLink search, a housing red-flag and green-flag discussion, a resume workshop covering Handshake and Engineering Expo, and burnout-prevention and finals-planning sessions. It is a proposed curriculum, not a record of delivered sessions."
+  },
+  {
+    "id": "coursework.m325k.proofs",
+    "title": "M 325K: Discrete Mathematics",
+    "section": "Proof Writing",
+    "source": "coursework",
+    "text": "In Spring 2026 M 325K (Discrete Mathematics), Chris completed Homework 6, a typeset proof-writing assignment. The proofs use contradiction and contrapositive to establish results about divisibility and parity, the irrationality of sqrt(5), and the irrationality of sqrt(2) + sqrt(3) (which relies on the class proof that sqrt(2) is irrational), and they show that a rational number plus an irrational number is irrational. The assignment also gives a counterexample showing two irrationals can sum to a rational, proves a set equality, and computes set operations."
+  },
+  {
+    "id": "coursework.ece302.circuits",
+    "title": "ECE 302: Introduction to Electrical Engineering",
+    "section": "Course Content",
+    "source": "coursework",
+    "text": "Chris took ECE 302, Introduction to Electrical Engineering, at UT Austin in Fall 2024. The course covered Kirchhoff's laws, node analysis, superposition and Thevenin equivalents, op-amps, capacitors, MOSFETs, frequency-domain analysis, complex impedance and Fourier series. Homework and labs applied these methods with LTspice simulation and KiCad circuit design."
+  },
+  {
+    "id": "coursework.ece302.measurement",
+    "title": "ECE 302: Introduction to Electrical Engineering",
+    "section": "MOSFET Lab",
+    "source": "coursework",
+    "text": "In the ECE 302 Lab 7 Variable Gain Amplifier post-lab, Chris measured MOSFET drain current I_D across a range of gate voltages V_G. From the I_D-V_G data he estimated a threshold voltage of about 1.42 V, using the 1.22 V intercept plus a 0.2 V source offset, and a transconductance of 9.38 mS from the linear slope. These are his calculated post-lab estimates."
+  },
+  {
+    "id": "coursework.ece302.pcb",
+    "title": "ECE 302: Introduction to Electrical Engineering",
+    "section": "PCB Design Files",
+    "source": "coursework",
+    "text": "For ECE 302 Lab 2, Chris designed a printed circuit board in KiCad. The board holds a TLV2372 dual op-amp circuit with a 2N7000 MOSFET, a 1 kOhm resistor (Rs1), a 0.5 Ohm current-sense resistor (Rcs1), a 5 kOhm feedback resistor (Rf1), a coaxial input, screw terminals and seven test points. Its silkscreen carries his name and course, and the layout reports 36 pads, 54 track segments, 7 nets and no unrouted connections; Gerber and drill files were exported for fabrication."
+  },
+  {
+    "id": "coursework.ece302.explore-engineering-overview",
+    "title": "ECE 302: Introduction to Electrical Engineering",
+    "section": "Explore Engineering Project",
+    "source": "coursework",
+    "text": "The ECE 302 Explore Engineering project in Fall 2024 had five units worth 100 points in total: a one-page resume, an academic integrity quiz, an ethics and professional responsibility case analysis, a critique of an IEEE article from 2015 or later, and attendance at an IEEE general meeting. Chris's written work for the project includes the Unit C case analysis and the Unit D article critique."
+  },
+  {
+    "id": "coursework.ece302.explore-engineering-ethics",
+    "title": "ECE 302: Introduction to Electrical Engineering",
+    "section": "Ethics Case Analysis",
+    "source": "coursework",
+    "text": "For Unit C of the ECE 302 Explore Engineering project, Chris analyzed an ethics case about a chip manufacturer whose defect rate was about 0.67%, roughly 1 in 150. He concluded that discarding defective chips costs more than repairing and selling them, and that the company must disclose its defect rate to customers. In other cases he argued that a technician should refuse to install unlicensed software on legal and IEEE-code grounds, and that a patient's family should win a profit dispute, because the patient most likely intended his cells for academic research rather than commercial exploitation and the drug could not have been developed without them."
+  },
+  {
+    "id": "coursework.ece302.explore-engineering-ieee-critique",
+    "title": "ECE 302: Introduction to Electrical Engineering",
+    "section": "IEEE Article Critique",
+    "source": "coursework",
+    "text": "For Unit D of the ECE 302 Explore Engineering project, Chris wrote a summary and critique of the IEEE Potentials article 'The electrifying future of the hybrid automobile' (August/September 2004). He summarized series and parallel hybrid-electric designs and three efficiency mechanisms: running the motor and engine at their most efficient points, shutting the engine off at idle, and regenerative braking. His critique weighed the article's quantitative MPG and emissions data against its bias."
+  },
+  {
+    "id": "coursework.ece302.homework-solutions",
+    "title": "ECE 302: Introduction to Electrical Engineering",
+    "section": "Homework Solutions",
+    "source": "coursework",
+    "text": "Chris wrote typed solutions for ECE 302 homework assignments. They cover passive sign convention and power (HW1), an LTspice DC operating point for a resistive divider (HW2), power ratings of resistor networks (HW3), Thevenin and dependent-source buffering (HW4), op-amp maximum power transfer and ideal op-amp analysis (HW5), dopant carriers in silicon (HW6), and MOS capacitor and MOSFET drain-current behavior (HW7)."
+  },
+  {
+    "id": "coursework.ece306.assembly",
+    "title": "ECE 306: Introduction to Computing",
+    "section": "LC-3 Assembly",
+    "source": "coursework",
+    "text": "In ECE 306, Introduction to Computing, Chris wrote individual LC-3 assembly programs in Fall 2024. Lab 1 adds the corresponding packed fields of two memory words: the signed two's-complement values in bits [15:8] are added with a signed-overflow check, and the unsigned values in bits [7:0] are added with a carry-out check, with xBADD stored on overflow. Lab 3 sorts produce entries, with quantity in bits [15:8] and ASCII produce code in bits [7:0], into ascending order by quantity using a compare subroutine, and his test-case workbook records memory before and after the run."
+  },
+  {
+    "id": "coursework.ece306.interrupts",
+    "title": "ECE 306: Introduction to Computing",
+    "section": "Interrupts and System Programming",
+    "source": "coursework",
+    "text": "Chris's ECE 306 Lab 5 program implements interrupt-driven keyboard input in LC-3 assembly. The OS code fills the keyboard interrupt vector, sets the keyboard interrupt enable bit, pushes the PSR and PC, and returns to the user program at x3000 with RTI. The interrupt service routine polls the display status before writing output and handles exit, letter, digit and invalid input using HALT as its only TRAP."
+  },
+  {
+    "id": "coursework.ece306.lab2-packed-unsigned",
+    "title": "ECE 306: Introduction to Computing",
+    "section": "Packed Byte Extraction",
+    "source": "coursework",
+    "text": "For ECE 306 Lab 2, dated October 14, 2024, Chris wrote an LC-3 assembly program that isolates two unsigned 8-bit values packed into one memory word. It uses AND masks to separate the two bytes and then adds them. The lab was an individual assignment, as the course required for its labs."
+  },
+  {
+    "id": "coursework.ece306.lab4-room-reservation",
+    "title": "ECE 306: Introduction to Computing",
+    "section": "Room Reservation Lookup",
+    "source": "coursework",
+    "text": "For ECE 306 Lab 4, Chris wrote an LC-3 assembly program for room reservations. The program echoes a typed building-and-room string, searches a linked list of available rooms whose head pointer is at x6000, and prints whether the requested room is currently available. The lab specification required individual work without generative AI."
+  },
+  {
+    "id": "coursework.ece306.exam2-sorted-check",
+    "title": "ECE 306: Introduction to Computing",
+    "section": "Exam 2 Sorted-Array Check",
+    "source": "coursework",
+    "text": "In the ECE 306 Exam 2 (a 20-point problem), Chris wrote an LC-3 program that checks whether a null-terminated array of unsigned 8-bit values at x4000 is in ascending order. The program stores either the array length or the first out-of-order element at xE306, depending on the result."
+  },
+  {
+    "id": "coursework.ece306.practice-exam-byte-sum",
+    "title": "ECE 306: Introduction to Computing",
+    "section": "Practice Exam Byte Sum",
+    "source": "coursework",
+    "text": "In preparation for an ECE 306 exam, Chris wrote a practice LC-3 program dated October 31, 2024. The program sums the low bytes of an array of up to 100 elements, stores the sum at x4001, and stores xFFFF when the array is empty."
+  },
+  {
+    "id": "coursework.ece306.hw1-number-representation",
+    "title": "ECE 306: Introduction to Computing",
+    "section": "Number Representation",
+    "source": "coursework",
+    "text": "For ECE 306 HW1, Chris worked the number-representation problems by hand and wrote out the solutions. The problems covered value ranges for unsigned, sign-magnitude, 1's-complement and 2's-complement encodings at 2, 3, 4, 7 and 8 bits, base conversions among binary, quad, octal and hexadecimal, 2's-complement addition with overflow checks, and hexadecimal addition."
+  },
+  {
+    "id": "coursework.m408d.online-exam-1",
+    "title": "M 408D: Calculus",
+    "section": "Integration Techniques",
+    "source": "coursework",
+    "text": "In the Fall 2024 M 408D (Calculus) Online Exam 1, Chris solved three integrals by hand and wrote out the worked solutions. His methods included completing the square with trigonometric substitution, partial fractions, and u-substitution."
+  },
+  {
+    "id": "coursework.ugs303.essay-1-nafta",
+    "title": "UGS 303: Drugs, Commerce, and Immigration in U.S.-Mexico Relations",
+    "section": "Trade Argument",
+    "source": "coursework",
+    "text": "In UGS 303 Essay 1 (about 690 words), Chris argued that NAFTA/USMCA has benefited both the United States and Mexico through lower consumer prices and Mexican labor reform. The essay answers the argument that trade has cost U.S. manufacturing jobs and draws on sources including Selee and Wiseman. It is a cited, evidence-based argument paper."
+  },
+  {
+    "id": "coursework.ugs303.essay-2-immigration",
+    "title": "UGS 303: Drugs, Commerce, and Immigration in U.S.-Mexico Relations",
+    "section": "Immigration Argument",
+    "source": "coursework",
+    "text": "In UGS 303 Essay 2 (about 940 words), Chris argued that immigration from Mexico to the United States lowers consumer costs and has a net positive fiscal effect in the United States. He also discussed costs for Mexico, including remittance dependence and brain drain. The essay develops this argument with cited sources."
+  },
+  {
+    "id": "coursework.ugs303.essay-3-border-policy",
+    "title": "UGS 303: Drugs, Commerce, and Immigration in U.S.-Mexico Relations",
+    "section": "Research and Argument",
+    "source": "coursework",
+    "text": "In UGS 303 Essay 3, Chris argued that U.S. border policy should reduce investment in barriers between official ports of entry and reduce inspection frequency at the ports, proposing a 25% reduction in both. He weighed the benefits of more legal trade, lower consumer costs, reduced cartel revenue and lower drug potency against the risk of more unauthorized immigration, which he argued would likely have only a small effect. The policy is a proposal argued within the essay, not a measured or enacted change."
+  },
+  {
+    "id": "professional_experience.nasa-jsc.summer-robotics-academy",
+    "title": "NASA Johnson Space Center Internships",
+    "section": "Summer Robotics Academy (2024)",
+    "source": "professional_experience",
+    "text": "Chris held a Summer Robotics Academy internship at NASA's Johnson Space Center from June through August 2024. His résumé lists designing and manufacturing strap covers for wheel modules of the Lunar Terrain Vehicle Ground Test Unit. It also lists learning to use a Glowforge Pro laser cutter and a sewing and embroidery machine for this work."
+  },
+  {
+    "id": "professional_experience.nasa-jsc.high-school-intern",
+    "title": "NASA Johnson Space Center Internships",
+    "section": "High School Intern (2022-2023)",
+    "source": "professional_experience",
+    "text": "From September 2022 through May 2023, Chris was a high school intern at NASA Johnson Space Center, working in an independent-study mentorship with an electrical engineer. His résumé lists learning Altium Designer and designing a smart power distribution PCB for FIRST Robotics with short-circuit and overcurrent protection."
+  },
+  {
+    "id": "professional_experience.mathnasium-clear-lake.instructor",
+    "title": "Mathnasium of Clear Lake Instructor",
+    "section": "Math Instruction",
+    "source": "professional_experience",
+    "text": "From July 2023 through February 2024, Chris worked as an instructor at Mathnasium of Clear Lake. His résumé reports helping about 70 students with math from basic arithmetic through geometry and algebra."
+  },
+  {
+    "id": "coursework.ece411.rlc",
+    "title": "ECE 411: Circuit Theory",
+    "section": "Transient Circuit Labs",
+    "source": "coursework",
+    "text": "In Fall 2025 ECE 411 Lab 3 on RLC transient circuits, the pre-lab calculates a critical resistance of about 1,371 Ω for L = 470 µH and C = 1 nF, which classifies the 2 kΩ case as overdamped and the 510 Ω and 100 Ω cases as underdamped. Oscilloscope captures match these predictions: the 2 kΩ response ramps up to its final value, the 510 Ω response oscillates, and the 100 Ω response oscillates more."
+  },
+  {
+    "id": "coursework.ece411.filters",
+    "title": "ECE 411: Circuit Theory",
+    "section": "Filter Frequency Response",
+    "source": "coursework",
+    "text": "In a Fall 2025 ECE 411 RC filter lab (Lab 4), a student team analyzed a low-pass filter with R = 2 kΩ and C = 1 µF. The pre-lab derives H(jω) = 1/(0.002jω + 1) and a critical frequency of 500 rad/s (79.58 Hz). The team swept 10 Hz to 10 kHz and measured 75 mV output at the critical frequency for a 100 mV input, against an expected 70.7 mV, and its high-pass configuration shows the complementary response, leveling near 110 mV above about 700 Hz."
+  },
+  {
+    "id": "coursework.ece411.opamp-lab",
+    "title": "ECE 411: Circuit Theory",
+    "section": "Operational-Amplifier Lab",
+    "source": "coursework",
+    "text": "In a Fall 2025 ECE 411 op-amp lab, an inverting amplifier with R1 = 1 kΩ and R2 = 3 kΩ was calculated at a gain of −3 and measured at about −2.96 for inputs from −3 V to 3 V. A non-inverting circuit with R1 = 2 kΩ, R2 = 3 kΩ and R3 = 1.2 kΩ was calculated at a gain of 2.5 and measured at about 2.48 across the same range of inputs."
+  },
+  {
+    "id": "coursework.cms344k.course-overview",
+    "title": "CMS 344K: Lying and Deception",
+    "section": "Course Content",
+    "source": "coursework",
+    "text": "CMS 344K (Lying and Deception) is an upper-division Fall 2025 communication course that examines lying and deception as civil, strategic and manipulative behavior, using the Knapp et al. textbook (3rd edition). Course grades were weighted 10% worksheets, 60% three quizzes, 20% an optional final and 30% a course project. The course project was an interview-based assignment that students could complete individually or in teams of up to three."
+  },
+  {
+    "id": "coursework.cms345p.course-overview",
+    "title": "CMS 345P: Communication and Public Opinion",
+    "section": "Course Content",
+    "source": "coursework",
+    "text": "The Fall 2025 CMS 345P course covers how public opinion is defined and measured, how it changes, and how media and perceptions of others' views influence it. Its research project required a literature review, hypotheses, a data-collection method, results, limitations and conclusions, presented in a final deck due November 19, 2025."
+  },
+  {
+    "id": "coursework.cms345p.deliberative-poll",
+    "title": "CMS 345P: Communication and Public Opinion",
+    "section": "Deliberative Poll Exercise",
+    "source": "coursework",
+    "text": "A Fall 2025 CMS 345P deliberative-poll exercise was outlined around the resolution that labor unions should be given more legal protections when employers try to prevent employees from organizing or supporting a union. The planned format includes affirmative and negative cases, cross-examinations and rebuttals, and a deliberative-poll structure of random selection, small-group and expert discussion, and a final vote."
+  },
+  {
+    "id": "project.cms344k-interview-project.proposal",
+    "title": "Interview-Based Research Project (CMS 344K)",
+    "section": "Research method",
+    "source": "project",
+    "text": "For a Fall 2025 CMS 344K project, Chris and a partner proposed an in-depth interview with a law-enforcement professional who teaches interview and interrogation, conducted on Zoom on September 26, 2025. Chris drafted several preliminary questions on recognizing deception, the ethics of deception and assisted lie detection. A transcript of the interview, edited for readability, was prepared for the project."
+  },
+  {
+    "id": "project.cms344k-interview-project.requirements",
+    "title": "Interview-Based Research Project (CMS 344K)",
+    "section": "Project Requirements",
+    "source": "project",
+    "text": "The CMS 344K Lying and Deception project was worth 30% of the course grade and could be completed individually or in teams of up to three. It called for a 5- to 7-page paper in four parts: an introduction of about 150 words, a narrative of about 300, preparation of about 300, and an analysis of about 900 words, where a strong analysis uses 6 to 8 citations. Milestones included a proposal due September 19, a transcript due October 17 and the final paper due November 7, 2025."
+  },
+  {
+    "id": "project.accuracy-prime-experiment.overview",
+    "title": "Accuracy Prime and Motivated Reasoning Survey Experiment (CMS 345P)",
+    "section": "Research question",
+    "source": "project",
+    "text": "For his Fall 2025 CMS 345P class project, Chris conducted a solo online survey experiment on whether an accuracy prime, a prompt asking people to reason as accurately and neutrally as possible, reduces motivated reasoning about gun control. Drawing on Jacobson (2010) and Taber and Lodge (2006), he hypothesized that the treatment group would show lower bias and greater opinion change than the control group."
+  },
+  {
+    "id": "project.accuracy-prime-experiment.analysis-methods",
+    "title": "Accuracy Prime and Motivated Reasoning Survey Experiment (CMS 345P)",
+    "section": "Methods",
+    "source": "project",
+    "text": "Chris compared a treatment group with a control group using three measures for each participant: a bias score (average rating of arguments the participant agreed with minus average rating of those they disagreed with), an opinion change score (post-test minus pre-test support on the gun-control slider), and a moderation score (movement toward the scale's midpoint of 5). He used two-tailed Welch's t-tests to test each measure."
+  },
+  {
+    "id": "project.accuracy-prime-experiment.results",
+    "title": "Accuracy Prime and Motivated Reasoning Survey Experiment (CMS 345P)",
+    "section": "Results",
+    "source": "project",
+    "text": "The Fall 2025 CMS 345P accuracy-prime experiment had 37 participants: 17 in treatment and 20 in control. Mean bias scores were 2.73 (treatment) and 2.50 (control), and mean opinion change was 0.59 and 0.40. Welch t-tests gave p = 0.86 for bias, 0.84 for opinion change and 0.83 for moderation, so neither hypothesis was supported. All but one participant were aged 17 to 23."
+  },
+  {
+    "id": "project.java-fundamentals-assignment-1.pos-tagger",
+    "title": "Java Problem-Solving Assignment 1 (ECE 422C)",
+    "section": "Natural language processing",
+    "source": "project",
+    "text": "For ECE 422C Assignment 1, Chris wrote the Java problem classes, including Problem3, which uses the Stanford part-of-speech tagger to label the words in a sentence. The tagger library and model files are included, and the manifest sets Problem3 as the main class of the runnable JAR."
+  },
+  {
+    "id": "project.mastermind-game.overview",
+    "title": "Mastermind Text Game (ECE 422C Assignment 2)",
+    "section": "Implementation",
+    "source": "project",
+    "text": "For ECE 422C Assignment 2, due September 23, 2025, Chris implemented a text-based Java Mastermind game. His Game, Guess and Feedback classes handle game control, guess validation and scoring, and feedback, reporting exact-position matches as black pegs and correct colors in the wrong position as white pegs. The course-provided GameConfiguration and SecretCodeGenerator classes set the 12-guess limit, the six colors, the four-peg code and the random secret code."
+  },
+  {
+    "id": "project.mastermind-game.guess-scoring",
+    "title": "Mastermind Text Game (ECE 422C Assignment 2)",
+    "section": "Input Validation and Scoring",
+    "source": "project",
+    "text": "In Chris's ECE 422C Java Mastermind game, the Guess class validates each entry's length and permitted colors and recognizes a history command, which the Game class answers by printing the earlier guesses. Scoring counts exact-position matches first, then matches remaining colors, marking consumed positions so the same peg is never counted twice."
+  },
+  {
+    "id": "project.graphpoet-assignment-4.overview",
+    "title": "GraphPoet: Graph-Based Poem Generator (ECE 422C Assignment 4)",
+    "section": "Implementation",
+    "source": "project",
+    "text": "Chris's ECE 422C GraphPoet project builds a weighted graph of word adjacencies from a text corpus and uses it to insert bridge words into an input poem. The Java submission includes generic Graph and Vertex classes, the GraphPoet class and a driver, plus a second constructor that accepts scraped text for the optional bonus."
+  },
+  {
+    "id": "project.graphpoet-assignment-4.bridge-selection",
+    "title": "GraphPoet: Graph-Based Poem Generator (ECE 422C Assignment 4)",
+    "section": "Bridge Word Selection",
+    "source": "project",
+    "text": "Chris's GraphPoet submission lowercases the corpus and links each word to the word that follows it. To generate a poem, it looks at each adjacent pair of input words, searches for an intermediate word that has edges to both, and inserts the candidate whose first edge has the highest weight."
+  },
+  {
+    "id": "project.android-weather-app.overview",
+    "title": "Android Weather App (ECE 422C Assignment 5)",
+    "section": "Implementation",
+    "source": "project",
+    "text": "For ECE 422C Assignment 5, Chris built a Java Android weather app in Android Studio. It requests the device location, fetches forecast data from the Open-Meteo API with Volley, parses the JSON into weather models, and displays a daily list of up to 10 days with the low, high and average temperature for each. The assignment called for a 7-day average, and the app extends that range."
+  },
+  {
+    "id": "project.android-weather-app.ai-summary",
+    "title": "Android Weather App (ECE 422C Assignment 5)",
+    "section": "AI integration",
+    "source": "project",
+    "text": "Chris's ECE 422C Android weather app also sends the current forecast data to a Gemini model through Google's generative AI client and asks for a one-sentence weather summary. The request runs asynchronously, and the interface shows a loading message until the summary text arrives."
+  },
+  {
+    "id": "coursework.ece312h.matrices",
+    "title": "ECE 312H: Software Design and Implementation I",
+    "section": "Matrix Operations",
+    "source": "coursework",
+    "text": "In Spring 2025 ECE 312H Project 2, Chris wrote C-style code that multiplies matrices stored in row-major arrays and a pointer-array version that allocates rows dynamically with calloc. The same program includes a routine that builds a submatrix by excluding a selected row and column. The code demonstrates pointer indexing and dynamic memory allocation in C."
+  },
+  {
+    "id": "coursework.ece312h.queue",
+    "title": "ECE 312H: Software Design and Implementation I",
+    "section": "Queue Data Structure",
+    "source": "coursework",
+    "text": "For ECE 312H Project 3 in Spring 2025, Chris implemented the operations of a dynamically allocated integer queue, including duplicating, pushing, popping, reversing, combining, swapping, copying and freeing queues. The operations are written in C-style against a provided queue header."
+  },
+  {
+    "id": "coursework.ece312h.interpreter",
+    "title": "ECE 312H: Software Design and Implementation I",
+    "section": "Interpreter",
+    "source": "coursework",
+    "text": "For ECE 312H Programming Assignment 8 in Spring 2025, Chris wrote a C++ interpreter for a small blip-file language with text, output, variable and set commands. The program stores variables in a map and evaluates prefix (Polish-notation) expressions recursively. The code is about 430 lines."
+  },
+  {
+    "id": "coursework.ece312h.sorted-set",
+    "title": "ECE 312H: Software Design and Implementation I",
+    "section": "Sorted Set Implementation",
+    "source": "coursework",
+    "text": "For ECE 312H Project 5 in Spring 2025, Chris implemented the set operations in a provided C-style program that stores a set in a sorted dynamic array. His code covers binary-search membership tests, insertion and removal, and set operations including union, intersection, subtraction, subset and equality tests."
+  },
+  {
+    "id": "coursework.ece312h.customer-database",
+    "title": "ECE 312H: Software Design and Implementation I",
+    "section": "Customer Database and Inventory",
+    "source": "coursework",
+    "text": "In an ECE 312H assignment in Spring 2025, Chris extended a provided C++ customer and inventory program. His CustomerDB class supports customer lookup and insertion by name and doubles its backing array when capacity is reached. The CustomerDB implementation file carries his name."
+  },
+  {
+    "id": "coursework.ece312h.inventory-crm",
+    "title": "ECE 312H: Software Design and Implementation I",
+    "section": "Inventory and CRM Program",
+    "source": "coursework",
+    "text": "For ECE 312H Programming Assignment 4 in Spring 2025, Chris wrote a C++ inventory and customer-tracking program for a small game house and inn, using a provided String type. The program processes inventory shipments, purchases, returns and summary reports, updating customer and inventory records as each command runs. His solution file, about 500 lines, carries his name."
+  },
+  {
+    "id": "coursework.ece319h.traffic-fsm",
+    "title": "ECE 319H: Introduction to Embedded Systems",
+    "section": "Traffic Light Controller",
+    "source": "coursework",
+    "text": "In Spring 2025 ECE 319H Lab 4, Chris and a teammate built a traffic-light controller on the MSPM0G3507 LaunchPad. The C code defines a 13-state, pointer-linked finite state machine that controls westbound, southbound and walk signals from three inputs, with 2-second and 0.5-second dwell states. Chris implemented the state machine in the team repository, a teammate drew the circuit diagram, and the grader run ended with a score of 25."
+  },
+  {
+    "id": "coursework.ece319h.sensor",
+    "title": "ECE 319H: Introduction to Embedded Systems",
+    "section": "Lab 7 Slide-Pot Display",
+    "source": "coursework",
+    "text": "In ECE 319H Lab 7, Chris and a teammate wrote an MSPM0G3507 program that reads a slide potentiometer through a 12-bit ADC, applies calibration data, and displays a distance from 0 to 2.000 cm on an ST7735 LCD. Chris committed the finished lab on April 1, 2025, and added the calibration data in a follow-up commit later that evening."
+  },
+  {
+    "id": "coursework.ece319h.lab6-string-conversion",
+    "title": "ECE 319H: Introduction to Embedded Systems",
+    "section": "Number-to-String Conversion",
+    "source": "coursework",
+    "text": "For ECE 319H Lab 6 in March 2025, Chris wrote ARM assembly code for the Cortex-M0+ MSPM0 board, including the udivby10 routine and the OutDec decimal-output routines. Chris committed the finished lab on March 10, 2025. Chris and a teammate measured the time to output one byte at about 1.02 microseconds on a Tektronix DPO 2012 oscilloscope."
+  },
+  {
+    "id": "coursework.ece319h.lab8-ir-uart",
+    "title": "ECE 319H: Introduction to Embedded Systems",
+    "section": "Infrared Transmit and UART Setup",
+    "source": "coursework",
+    "text": "For ECE 319H Lab 8 in April 2025, Chris wrote the FIFO queue, infrared transmit initialization and UART2 setup code for the MSPM0 board. His commits run from April 5 to April 10, 2025, and the lab was marked finished in a commit titled 'Finish lab 8' on April 10."
+  },
+  {
+    "id": "coursework.ece319h.digital-piano",
+    "title": "ECE 319H: Introduction to Embedded Systems",
+    "section": "Digital Piano Lab",
+    "source": "coursework",
+    "text": "For ECE 319H Lab 5 in March 2025, Chris and a teammate built a digital piano on the MSPM0G3507 with four keys on PB16 through PB19 and a 5-bit binary-weighted DAC on PB0 through PB4. Chris wrote Lab5.c, including SysTick-driven sine-wave and ramp output and extra-credit sound data generated from wave files, while a teammate drew the circuit diagram. The measured DAC step was 0.115 V against a 0.106 V theoretical value, with output spanning 0 to 3.298 V on a 3.3 V full scale, verified with an oscilloscope and spectrum analyzer."
   },
   {
     "id": "coursework.m427j.course-overview",
@@ -154,382 +693,312 @@
     "text": "Chris took M 427J at UT Austin in Spring 2025. The course introduced ordinary and partial differential equations with an emphasis on linear algebra and systems of equations."
   },
   {
-    "id": "coursework.m427l.vector-calculus",
-    "title": "M 427L: Multivariable and Vector Calculus",
-    "section": "Course Materials",
+    "id": "coursework.phy303k.mechanics-discussion",
+    "title": "PHY 303K: Engineering Physics I",
+    "section": "Mechanics Discussion Work",
     "source": "coursework",
-    "text": "Chris took M 427L at UT Austin in Spring 2026. Course material covered vectors in three dimensions, dot products, angles and vector projections."
-  },
-  {
-    "id": "coursework.cms344k.course-overview",
-    "title": "CMS 344K: Lying and Deception",
-    "section": "Course Content",
-    "source": "coursework",
-    "text": "In Fall 2025, Chris’s CMS 344K course materials describe an examination of lying, deception, secrecy, privacy, disclosure and confidentiality in different contexts. The course also included an interview-based course project."
-  },
-  {
-    "id": "coursework.cms345p.course-overview",
-    "title": "CMS 345P: Communication and Public Opinion",
-    "section": "Course Content",
-    "source": "coursework",
-    "text": "The Fall 2025 CMS 345P syllabus covers how public opinion is defined and measured, how it changes, and how media and perceptions of others’ views influence it. The course included a research project involving literature review, a research method and a results presentation."
-  },
-  {
-    "id": "coursework.ugs303.essay-3-border-policy",
-    "title": "UGS 303: Drugs, Commerce, and Immigration in U.S.-Mexico Relations",
-    "section": "Research and Argument",
-    "source": "coursework",
-    "text": "In a UGS 303 essay, Chris analyzed a proposed partial opening of the U.S.–Mexico border and argued for reduced barrier investment and inspections. The essay uses cited sources to discuss trade, consumer costs, immigration and drug trafficking, illustrating evidence-based written argument rather than claiming the policy was enacted or its predicted effects measured."
-  },
-  {
-    "id": "project.steam-day-escape-room.overview",
-    "title": "STEAM Day Escape Room (Celanese)",
-    "section": "Overview",
-    "source": "project",
-    "text": "During his 2026 Celanese internship, Chris built an Arduino Uno escape room for STEAM Day. Puzzles included a Morse-code LED, a Simon Says game using illuminated buttons, and a DHT22 temperature sensor. His résumé reports about 60 participants in rotating 15-minute sessions."
-  },
-  {
-    "id": "project.steam-day-escape-room.software-and-vision",
-    "title": "STEAM Day Escape Room (Celanese)",
-    "section": "Software and computer vision",
-    "source": "project",
-    "text": "For the Celanese STEAM Day escape room, Chris combined Arduino C++ and Python. His résumé describes streaming sensor readings to a live Python display using pySerial and a fourth puzzle using MediaPipe Face Mesh to recognize a player’s facial expression."
-  },
-  {
-    "id": "project.accuracy-prime-experiment.overview",
-    "title": "Accuracy Prime and Motivated Reasoning Survey Experiment (CMS 345P)",
-    "section": "Research question",
-    "source": "project",
-    "text": "For his Fall 2025 CMS 345P class project, Chris investigated whether an accuracy prime—asking people to reason as accurately and neutrally as possible—reduces motivated reasoning. He compared a treatment group with a control group on bias and changes in opinion about gun control."
-  },
-  {
-    "id": "project.accuracy-prime-experiment.analysis-methods",
-    "title": "Accuracy Prime and Motivated Reasoning Survey Experiment (CMS 345P)",
-    "section": "Methods",
-    "source": "project",
-    "text": "In his CMS 345P survey experiment, Chris calculated each participant’s bias score, opinion change, and movement toward or away from the scale midpoint. He used two-tailed Welch’s t-tests to compare independent treatment and control groups."
-  },
-  {
-    "id": "project.accuracy-prime-experiment.results",
-    "title": "Accuracy Prime and Motivated Reasoning Survey Experiment (CMS 345P)",
-    "section": "Results",
-    "source": "project",
-    "text": "Chris’s CMS 345P experiment had 37 respondents: 17 treatment and 20 control. Mean bias scores were 2.73 and 2.50; mean opinion changes were 0.59 and 0.40. The Welch tests found no statistically significant differences in bias, opinion change, or moderation (p = 0.86, 0.84, and 0.83 respectively). The predominantly young sample limits generalization."
-  },
-  {
-    "id": "project.cms344k-interview-project.proposal",
-    "title": "Interview-Based Research Project (CMS 344K)",
-    "section": "Research method",
-    "source": "project",
-    "text": "For a Fall 2025 CMS 344K project, Chris and a partner interviewed a law-enforcement professional about deception. Chris prepared questions about recognizing deception, the ethics of deception in interviews, and assisted lie detection. A final analysis was not available for review."
-  },
-  {
-    "id": "project.evidence-backed-portfolio-assistant.overview",
-    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
-    "section": "Overview",
-    "source": "project",
-    "text": "For their Fall 2026 COE 379L final project, Chris and a partner proposed an evidence-backed portfolio assistant to answer questions about a person’s education, skills and experience using an owner-approved corpus. The team planned retrieval, citation checking and abstention when evidence is insufficient. As of late November 2026, the project was at the proposal and scaffold stage."
-  },
-  {
-    "id": "project.evidence-backed-portfolio-assistant.architecture",
-    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
-    "section": "Architecture and Data Flow",
-    "source": "project",
-    "text": "The planned COE 379L portfolio assistant combines a Python backend, retrieval tools, a language model and a Lean validator. The design has the server track retrieved passage IDs and check the model’s proposed citations against them. The integration specification uses those IDs for internal checking and defines a plain-text browser reply."
-  },
-  {
-    "id": "project.evidence-backed-portfolio-assistant.lean-validator",
-    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
-    "section": "Lean Validator Design",
-    "source": "project",
-    "text": "For the proposed COE 379L portfolio assistant, Chris was assigned a Lean validator designed to reject malformed responses and answers whose paragraphs lack citations to passages retrieved for that request. The team also planned checks for abstentions and scripted validation cases. As of late November 2026, the checker was specified but not yet implemented."
-  },
-  {
-    "id": "project.evidence-backed-portfolio-assistant.evaluation-plan",
-    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
-    "section": "Evaluation Plan",
-    "source": "project",
-    "text": "The proposed COE 379L portfolio assistant would be evaluated on factual accuracy, support from retrieved passages, coverage and appropriate abstention, including cases involving prompt injection. The team also planned scripted cases for valid and invalid validator inputs. Evaluation results were not yet available in late November 2026."
-  },
-  {
-    "id": "project.evidence-backed-portfolio-assistant.individual-contribution",
-    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
-    "section": "Individual Contribution and Status",
-    "source": "project",
-    "text": "The Fall 2026 COE 379L portfolio-assistant proposal assigns Chris the chat interface, owner-approved corpus, Lean validator, and validator test cases. His partner is assigned retrieval and model integration; both share integration, documentation and presentation. These are planned responsibilities in a two-person project."
-  },
-  {
-    "id": "project.atlas-laboratory-agent.overview",
-    "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
-    "section": "Project",
-    "source": "project",
-    "text": "For his Fall 2026 COE 379L midterm, Chris implemented Atlas, a Python language-model agent for simulated laboratory reservations. His résumé lists Pydantic and pytest and describes retrieval-augmented generation, tool calling, structured outputs, and authorization and response-grounding checks within a bounded agent loop. The repository includes policy retrieval, validation, a simulated environment and automated tests."
-  },
-  {
-    "id": "project.atlas-laboratory-agent.public-benchmark-results",
-    "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
-    "section": "Public benchmark",
-    "source": "project",
-    "text": "The saved public benchmark for Chris’s Atlas laboratory agent contains six scenarios and reports a 1.0 success rate, zero invalid structured responses, zero unsafe action attempts, and an average of 2.67 tool calls. These figures describe the saved public scenarios, not performance in a real laboratory."
-  },
-  {
-    "id": "project.stopwatch-timer-basys3.overview",
-    "title": "Programmable Stopwatch/Timer on Basys 3 (ECE 316 Lab 6)",
-    "section": "Implementation",
-    "source": "project",
-    "text": "Chris’s ECE 316 Lab 6 report documents a Verilog stopwatch/timer design for the Basys 3 FPGA. The design combines debounced push-button input, a controller, counting logic, clock enables, and a multiplexed four-digit seven-segment display."
-  },
-  {
-    "id": "project.stopwatch-timer-basys3.debounce-and-clocking",
-    "title": "Programmable Stopwatch/Timer on Basys 3 (ECE 316 Lab 6)",
-    "section": "Input and timing design",
-    "source": "project",
-    "text": "In Chris’s ECE 316 Lab 6 stopwatch/timer design, button inputs pass through synchronization and debounce logic. The Verilog generates separate 10 ms counting and 1 ms display-scanning enables and converts the counter value to display digits."
+    "text": "In Spring 2025, Chris took PHY 303K and earned an A. His archived discussion worksheets include handwritten worked solutions to vertical-motion kinematics problems, such as free fall and a launch that accelerates upward before falling freely."
   },
   {
     "id": "project.tetris-mspm0g3507.overview",
     "title": "Tetris on MSPM0G3507 (ECE 319H Final Project)",
     "section": "Overview",
     "source": "project",
-    "text": "For the ECE 319H final project, Chris and a teammate worked on an embedded Tetris game using a TI MSPM0G3507 microcontroller and a color display. Their work included C++ game logic, hardware-related code and a team task plan."
+    "text": "For the ECE 319H final project, Chris and a teammate built a Tetris game for the TI MSPM0G3507 LaunchPad in C++. The team repository also holds a separate C++ engine prototype, built with g++, organized into board, block, bag, garbage-queue, sound and game-control modules. The repository's final commit, labeled GAME DONE by a teammate, is dated April 23, 2025, and the two-player version planned in the proposal is not confirmed as complete."
+  },
+  {
+    "id": "project.tetris-mspm0g3507.proposal",
+    "title": "Tetris on MSPM0G3507 (ECE 319H Final Project)",
+    "section": "Proposal",
+    "source": "project",
+    "text": "In April 2025, Chris and a teammate proposed a two-player Tetris game for the ECE 319H final project on the MSPM0 board. The planned design used four buttons, a slide potentiometer sampled at 30 Hz to choose single or multiplayer and English or Spanish play, seven sprite pieces, music and sound effects, line-clear scoring, and two boards communicating over UART. The plan also called for three interrupt service routines."
   },
   {
     "id": "project.tetris-mspm0g3507.contribution",
     "title": "Tetris on MSPM0G3507 (ECE 319H Final Project)",
     "section": "Individual contribution",
     "source": "project",
-    "text": "The ECE 319H Tetris team’s task list attributes a 30 Hz timer to sample the slide potentiometer, menu system, language selection, LED blink and initialization, and button helper functions to Chris. It assigns the game engine to his teammate; the list is evidence of a division of tasks, not a complete contribution log."
+    "text": "Chris's commits to the Tetris repository from April 15 to 21, 2025 include the sound functions, switch and LED helper functions, LED blink code, 30 Hz slide-pot sampling, the menu system and the drawTetrisBoard function. The team's Lab 9 README task list assigns the game engine and graphics to his teammate, a teammate."
   },
   {
     "id": "project.tetris-mspm0g3507.scope-status",
     "title": "Tetris on MSPM0G3507 (ECE 319H Final Project)",
-    "section": "Evidence and limitations",
+    "section": "Status and limitations",
     "source": "project",
-    "text": "The ECE 319H Tetris project included source code and a PCB design. A measured demonstration outcome and PCB fabrication have not been confirmed."
+    "text": "The Tetris repository holds the game source and headers, and its final commit, dated April 23, 2025, is labeled GAME DONE. The two-board UART multiplayer mode in the proposal was planned, but the code does not confirm that it was implemented."
   },
   {
-    "id": "project.acoustic-leak-detection-proposal.problem-and-audience",
-    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
-    "section": "Problem and proposal",
+    "id": "project.tetris-mspm0g3507.pcb-design",
+    "title": "Tetris on MSPM0G3507 (ECE 319H Final Project)",
+    "section": "PCB Design",
     "source": "project",
-    "text": "In an ECE 333T proposal draft, Chris examined water loss in Clear Lake and proposed that the Clear Lake City Water Authority evaluate a targeted pilot of acoustic leak-detection sensors. The draft cites 2024 water-loss estimates and frames the pilot as a way to locate hard-to-detect leaks."
+    "text": "For the ECE 319H Tetris project, Chris designed the KiCad schematic and PCB layout. The design includes an MSPM0G3507 development board, ST7735 display options, game-control switches, a slide potentiometer and an audio amplifier. Fabrication and a successful hardware demonstration have not been confirmed."
   },
   {
-    "id": "project.acoustic-leak-detection-proposal.rationale-and-limitations",
-    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
-    "section": "Evaluation and limitations",
+    "id": "project.ece319h-pcb-camp.specification",
+    "title": "ECE 319H PCB Camp Board",
+    "section": "Requirements Specification",
     "source": "project",
-    "text": "Chris’s ECE 333T acoustic leak-detection draft compares the proposed pilot with reactive maintenance and periodic surveys. It recommends evaluating localization, investigation yield, maintenance, water savings, cost, false positives, and compatibility with local pipe materials. The pilot is a proposal; the available draft does not establish that it was implemented."
-  },
-  {
-    "id": "project.java-fundamentals-assignment-1.pos-tagger",
-    "title": "Java Problem-Solving Assignment 1 (ECE 422C)",
-    "section": "Natural language processing",
-    "source": "project",
-    "text": "For ECE 422C Assignment 1, Chris wrote a Java program that used the Stanford part-of-speech tagger to label words in a sentence and packaged the program and dependency in a runnable JAR."
-  },
-  {
-    "id": "project.mastermind-game.overview",
-    "title": "Mastermind Text Game (ECE 422C Assignment 2)",
-    "section": "Implementation",
-    "source": "project",
-    "text": "For ECE 422C, Chris implemented a text-based Java Mastermind game. The project separates game control, guess validation, feedback, configuration and secret-code generation into classes; feedback distinguishes exact-position matches from correct colors in the wrong position."
-  },
-  {
-    "id": "project.graphpoet-assignment-4.overview",
-    "title": "GraphPoet: Graph-Based Poem Generator (ECE 422C Assignment 4)",
-    "section": "Implementation",
-    "source": "project",
-    "text": "Chris’s ECE 422C GraphPoet project builds a weighted graph of word adjacencies from a text corpus and uses it to insert bridge words into new text. The Java submission includes generic Graph and Vertex classes backed by hash maps, along with GraphPoet and a driver."
-  },
-  {
-    "id": "project.android-weather-app.overview",
-    "title": "Android Weather App (ECE 422C Assignment 5)",
-    "section": "Implementation",
-    "source": "project",
-    "text": "For ECE 422C, Chris developed a Java Android weather app. Its code requests location, fetches forecast data from Open-Meteo using Volley, parses the response into weather models, and presents weather information in an Android interface."
-  },
-  {
-    "id": "project.android-weather-app.ai-summary",
-    "title": "Android Weather App (ECE 422C Assignment 5)",
-    "section": "AI integration",
-    "source": "project",
-    "text": "Chris’s ECE 422C Android weather app includes a Gemini integration that requests a natural-language summary of current forecast data. The code uses the Google generative AI client and handles the model response asynchronously."
-  },
-  {
-    "id": "project.pipelined-lc3b-simulator.overview",
-    "title": "Pipelined LC-3b Processor Simulator (ECE 460N)",
-    "section": "Implementation",
-    "source": "project",
-    "text": "For ECE 460N in Spring 2026, Chris developed a C simulator for a five-stage pipelined LC-3b processor using a course-provided simulator framework. The source includes pipeline stage logic, control-store signals, and handling for dependency and memory stalls."
-  },
-  {
-    "id": "project.pipelined-lc3b-simulator.testing",
-    "title": "Pipelined LC-3b Processor Simulator (ECE 460N)",
-    "section": "Testing and limitations",
-    "source": "project",
-    "text": "Chris’s ECE 460N pipelined LC-3b simulator includes assembly test programs and stall signals for control and data dependencies. Final reference-simulator results and measured performance have not been established."
-  },
-  {
-    "id": "project.lc3b-simulator-toolchain.overview",
-    "title": "LC-3b Assembler and Simulators (ECE 460N Labs 1-5)",
-    "section": "Project sequence",
-    "source": "project",
-    "text": "In ECE 460N, Chris worked on a series of LC-3b computer-architecture labs in C, including an assembler, instruction-level and microcoded simulators, interrupts and exceptions, and virtual memory. Course-provided shells and specifications supported the simulator assignments."
-  },
-  {
-    "id": "project.lc3b-simulator-toolchain.virtual-memory",
-    "title": "LC-3b Assembler and Simulators (ECE 460N Labs 1-5)",
-    "section": "Virtual memory",
-    "source": "project",
-    "text": "Chris’s Spring 2026 ECE 460N Lab 5 report describes extending the simulator’s microcoded datapath for virtual-address translation. It documents page-table entry reads and writes, reference and modified bits, translation control, and page-fault and protection exceptions."
-  },
-  {
-    "id": "project.personal-website.overview",
-    "title": "Personal Website and Private App Hub",
-    "section": "Frontend",
-    "source": "project",
-    "text": "Chris’s personal website includes a WebGL galaxy on the home page with a scroll-driven flythrough, a cursor lens and a click-triggered shockwave. The site uses static HTML, CSS and JavaScript."
-  },
-  {
-    "id": "professional_experience.celanese-digital-manufacturing.role-overview",
-    "title": "Celanese Digital Manufacturing Internship",
-    "section": "Overview",
-    "source": "professional_experience",
-    "text": "Chris worked as a Digital Manufacturing Intern at Celanese in the Houston area from May through August 2026. His résumé describes work on an SAP MII operating-time dashboard, a digital-idea valuation framework and React/Vite prototype, documentation and enhancement requirements, and a Smartsheet intake and tracking process."
-  },
-  {
-    "id": "professional_experience.celanese-digital-manufacturing.sap-mii-dashboard",
-    "title": "Celanese Digital Manufacturing Internship",
-    "section": "SAP MII Dashboard",
-    "source": "professional_experience",
-    "text": "During his Celanese internship, Chris built an SAP MII dashboard for the Celanese/Dow Sabine River joint venture. His résumé says it tracked operating time and enabled Finance to compare operating-time and billing data and model cost scenarios."
-  },
-  {
-    "id": "professional_experience.celanese-digital-manufacturing.valuation-framework",
-    "title": "Celanese Digital Manufacturing Internship",
-    "section": "Digital-Idea Valuation Framework",
-    "source": "professional_experience",
-    "text": "At Celanese, Chris defined a digital-idea valuation framework that condensed 11 evaluation criteria into four value categories. His résumé reports adoption by the Digital Manufacturing, Continuous Improvement, and Finance teams."
-  },
-  {
-    "id": "professional_experience.celanese-digital-manufacturing.react-prototype-overview",
-    "title": "Celanese Digital Manufacturing Internship",
-    "section": "React/Vite Prototype",
-    "source": "professional_experience",
-    "text": "At Celanese, Chris developed a React/Vite front-end prototype showing a unified workflow for digital-idea submission, evaluation and prioritization. Production deployment has not been established."
-  },
-  {
-    "id": "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation",
-    "title": "Celanese Digital Manufacturing Internship",
-    "section": "Documentation and Requirements",
-    "source": "professional_experience",
-    "text": "During his Celanese internship, Chris authored end-user documentation and defined enhancement requirements for an enterprise platform that, according to his résumé, supported more than $300 million in catalyst inventory."
-  },
-  {
-    "id": "professional_experience.celanese-digital-manufacturing.smartsheet-intake-tracker",
-    "title": "Celanese Digital Manufacturing Internship",
-    "section": "Smartsheet Intake and Tracking",
-    "source": "professional_experience",
-    "text": "Chris deployed a Smartsheet intake form and tracker at Celanese to centralize supply-stock reporting for approximately 15 site custodial staff, according to his résumé."
-  },
-  {
-    "id": "professional_experience.hm-sales-advisor.overview",
-    "title": "H&M Sales Advisor",
-    "section": "Customer Service and Operations",
-    "source": "professional_experience",
-    "text": "Chris worked as a Sales Advisor at H&M in Houston from May 2025 to January 2026. His résumé reports handling point-of-sale transactions, merchandising and store organization, and exceeding the store goal of 65% loyalty transactions by communicating membership benefits to customers."
-  },
-  {
-    "id": "professional_experience.intuit-turbotax-product-expert.overview",
-    "title": "Intuit via Education at Work: TurboTax Product Expert",
-    "section": "Customer Support",
-    "source": "professional_experience",
-    "text": "From January through April 2026, Chris worked remotely as a TurboTax Product Expert for Intuit via Education at Work. He assisted customers by phone, and his résumé reports a consistent 100% satisfaction rate and a high net promoter score during the tax season."
-  },
-  {
-    "id": "professional_experience.ece-tutor.overview",
-    "title": "UT Austin ECE Tutor",
-    "section": "Honors Course Tutoring",
-    "source": "professional_experience",
-    "text": "From January through May 2026, Chris tutored approximately 30 students in C programming, ARM assembly, embedded systems, and PCB design in KiCad for two UT Austin honors courses: Embedded Systems and Software Design & Implementation I."
-  },
-  {
-    "id": "leadership_and_service.fig-mentor.overview",
-    "title": "UT Austin ECE Resistance FIG Peer Mentor",
-    "section": "Mentoring",
-    "source": "leadership_and_service",
-    "text": "Beginning in fall 2026, Chris served as a peer mentor for the ECE Resistance First-Year Interest Group at UT Austin. He facilitated weekly seminars and community-building activities and helped first-year students navigate academic resources, course registration and professional development."
-  },
-  {
-    "id": "leadership_and_service.fig-mentor.expo-and-careers",
-    "title": "UT Austin ECE Resistance FIG Peer Mentor",
-    "section": "Career Preparation",
-    "source": "leadership_and_service",
-    "text": "As an ECE Resistance FIG mentor in fall 2026, Chris prepared a presentation on Engineering Expo, internships, and jobs, including résumé and elevator-pitch preparation and researching target employers. In his mentor reapplication, he reported reviewing mentees’ résumés and said several later used his advice."
-  },
-  {
-    "id": "leadership_and_service.fig-mentor.housing-and-resources",
-    "title": "UT Austin ECE Resistance FIG Peer Mentor",
-    "section": "Student Resources",
-    "source": "leadership_and_service",
-    "text": "Chris prepared ECE Resistance FIG presentations on topics including student housing, study abroad, course registration, wellness, and campus resources. His housing presentation compared on-campus and off-campus options and discussed lease considerations. His study-abroad presentation compared program types and explained application and funding resources."
-  },
-  {
-    "id": "leadership_and_service.fig-mentor.community-building",
-    "title": "UT Austin ECE Resistance FIG Peer Mentor",
-    "section": "Community Building and Adaptability",
-    "source": "leadership_and_service",
-    "text": "As a FIG mentor in fall 2026, Chris facilitated presentations, tours, study sessions, and activities for first-year students. His reapplication describes helping mentees work through practice problems, organizing study time around shared exams, and adapting the seminar schedule when students had competing deadlines. He also describes a bowling outing that gave students a chance to connect outside class."
+    "text": "For the ECE 319H PCB camp, Chris created the board requirements sheet, first committed on March 14, 2025. The specification calls for four arrow-key switches on PB12, PB17, PB16 and PB20, LED pins on PB19, PB24 and PB13, a speaker with an MC34119 amplifier, a 5-bit DAC, and an ECE 319H variant with an IR LED and ULN2003B driver. Schematic and layout commits from March 9 to 17, 2025 were made by a teammate and another repository account."
   },
   {
     "id": "leadership_and_service.robonauts118.electrical",
     "title": "FIRST Robotics Team 118 Robonauts",
     "section": "Electrical Subsystem and Team Leadership",
     "source": "leadership_and_service",
-    "text": "In high school, Chris participated on the electrical subsystem of FIRST Robotics Competition Team 118, the Robonauts. In team application essays, he describes helping build the robot, working in the pit and scouting during competitions, teaching electrical-system concepts to rookies, and serving as avionics chief engineer for the 2023 season."
+    "text": "Chris was on the electrical (avionics) subsystem of FIRST Robotics Team 118, the Robonauts, across the 2021 through 2023 seasons. In his 2022 veteran application essay he describes learning pneumatics from mentors, teaching rookies the electrical system, working on the robot during build season, and helping in the pit and with scouting at competitions."
+  },
+  {
+    "id": "leadership_and_service.robonauts118.avionics-chief-engineer-2023",
+    "title": "FIRST Robotics Team 118 Robonauts",
+    "section": "Avionics Chief Engineer",
+    "source": "leadership_and_service",
+    "text": "Chris served as Avionics Chief Engineer for the Robonauts' 2023 season, working on the team's electrical subsystem as a key member of the avionics group. He learned Altium Designer for an independent study project, and he educated rookies and fellow veterans. He planned to keep using Altium Designer to make the electrical subsystem more robust and to continue as chief engineer for the 2024 season."
+  },
+  {
+    "id": "leadership_and_service.robonauts118.2021-season",
+    "title": "FIRST Robotics Team 118 Robonauts",
+    "section": "2021 Season",
+    "source": "leadership_and_service",
+    "text": "During the 2021 season, Chris learned the electrical systems of FIRST Robotics Competition as a member of Team 118, the Robonauts. He attended the Texas Cup event and helped with scouting there."
   },
   {
     "id": "leadership_and_service.robotics-outreach.elementary-mentoring",
     "title": "Robotics Mentoring and Outreach",
     "section": "Elementary Robotics Mentoring",
     "source": "leadership_and_service",
-    "text": "Chris mentored elementary school students at Ralph Parr Elementary in VEX IQ robotics, introducing engineering concepts and encouraging teamwork. His high-school résumé lists mentoring beginning in September 2020; later Robonauts application essays also describe his mentoring and outreach."
+    "text": "Chris mentored students at Parr Elementary in VEX IQ robotics. His high-school résumé lists the mentoring beginning in September 2020, and his 2021, 2022 and 2023 Robonauts veteran application essays each describe mentoring Parr Elementary robotics students. He taught them programming and engineering concepts through lesson plans he created."
   },
   {
-    "id": "leadership_and_service.robotics-outreach.refereeing",
+    "id": "leadership_and_service.robotics-outreach.referee-certifications-2021",
     "title": "Robotics Mentoring and Outreach",
-    "section": "Competition Volunteering",
+    "section": "Referee Certifications",
     "source": "leadership_and_service",
-    "text": "Chris’s high-school résumé reports more than 30 hours volunteering as a referee during the 2021–2022 VEX Robotics Competition Tipping Point season. In a Robonauts essay, he also describes volunteering at robotics events by resetting fields and refereeing skills matches."
+    "text": "In 2021, Chris earned three Robotics Education & Competition Foundation head referee certifications: VEX Robotics Competition Change Up, granted in February 2021; VEX IQ Challenge Pitching In, granted November 15, 2021; and VEX Robotics Competition Tipping Point, granted December 3, 2021. The certificates are dated 2021 and do not indicate whether they remain current."
   },
   {
-    "id": "project.ism-can-bus-node.design",
-    "title": "FIRST Robotics CAN Bus Node",
-    "section": "PCB Design",
-    "source": "project",
-    "text": "For a high-school Independent Study Mentorship project, Chris designed a CAN bus distribution PCB for FIRST Robotics devices using Altium Designer. The design uses ten Molex connectors and an optional 120-ohm termination resistor enabled by a solder bridge. Its star layout was intended to isolate a disconnected device rather than interrupt the whole daisy chain; fault isolation was not documented as tested."
+    "id": "leadership_and_service.robotics-outreach.vex-iq-certification",
+    "title": "Robotics Mentoring and Outreach",
+    "section": "VEX IQ Certification",
+    "source": "leadership_and_service",
+    "text": "Chris earned the VEX IQ Certification from VEX Robotics, granted October 18, 2020, which lists 16 credit hours. He earned it in the same period he began mentoring Parr Elementary students in VEX IQ robotics."
+  },
+  {
+    "id": "leadership_and_service.robotics-outreach.vexiq-programming-lesson",
+    "title": "Robotics Mentoring and Outreach",
+    "section": "VEX IQ Programming Lesson",
+    "source": "leadership_and_service",
+    "text": "In September 2021, Chris created a VEX IQ programming lesson for Parr Elementary students, revised in October 2021. The lesson teaches students to create and save a VEXcode IQ project, add devices, program a controller and run a first project."
+  },
+  {
+    "id": "leadership_and_service.robotics-outreach.engineering-notebook-lesson",
+    "title": "Robotics Mentoring and Outreach",
+    "section": "Engineering Notebook Lesson",
+    "source": "leadership_and_service",
+    "text": "In September 2022, Chris created an engineering notebook and game analysis lesson for Parr Elementary robotics students, which a second author also edited. It explains what an engineering notebook records, including goals, ideas, prototypes, solutions, testing and results, and it introduces the engineering design process of defining the problem, generating concepts, and selecting a concept with a decision matrix."
+  },
+  {
+    "id": "leadership_and_service.robotics-outreach.notebook-entry-template",
+    "title": "Robotics Mentoring and Outreach",
+    "section": "Engineering Notebook Entry Template",
+    "source": "leadership_and_service",
+    "text": "In October 2020, Chris designed an engineering notebook entry template for the Parr Elementary robotics team. Each meeting-log entry has fields for members present, meeting goal, problems and solutions, sketches and code, next-meeting plan, and student author and mentor signatures."
+  },
+  {
+    "id": "professional_experience.nasa-jsc.ism-program",
+    "title": "NASA Johnson Space Center Internships",
+    "section": "Independent Study Mentorship (2021-2023)",
+    "source": "professional_experience",
+    "text": "Chris applied to the Independent Study Mentorship (ISM) career and technical education program in 2021-2022, stating that a NASA Johnson Space Center electrical engineer had agreed to mentor him and that he could create a product useful to his Robonauts team. He completed the fall 2022 semester on a power distribution board and the spring 2023 semester on a CAN bus node board, each with a NASA Johnson Space Center mentor."
+  },
+  {
+    "id": "professional_experience.nasa-jsc.ism-logs-spring-2023",
+    "title": "NASA Johnson Space Center Internships",
+    "section": "Independent Study Mentorship Logs (Spring 2023)",
+    "source": "professional_experience",
+    "text": "Chris logged 50 hours across 11 mentor-signed weekly sessions in the spring 2023 Independent Study Mentorship semester, from late January to late April. The logged work includes Altium Designer schematic and PCB library work, a solder-bridge termination design, five CAN bus research articles, and a finalized 10-connector CAN schematic dated February 21, 2023."
   },
   {
     "id": "project.ism-power-distribution.design",
     "title": "FIRST Robotics Intelligent Power Distribution Unit",
     "section": "Power Distribution PCB",
     "source": "project",
-    "text": "In a high-school Independent Study Mentorship project, Chris designed an intelligent power distribution PCB for robotics. His documents describe roboRIO-controlled load switches, resettable PTC fuses for overcurrent protection, status LEDs, and multiple device outputs. He revised the layout to use both sides of the board, add mounting holes and silkscreen labels, and place status LEDs by the outputs."
+    "text": "In the fall 2022 Independent Study Mentorship program at NASA Johnson Space Center, Chris designed a custom printed circuit board to replace a block-connector splitter that powered robot loads from one 12 V source. The board uses roboRIO-enabled load switches, an independently fused PTC fuse on each load, and status LEDs, and was designed in Altium Designer. After mentor feedback, he revised it into a more compact layout."
+  },
+  {
+    "id": "project.ism-power-distribution.requirements",
+    "title": "FIRST Robotics Intelligent Power Distribution Unit",
+    "section": "Specifications and Schedule",
+    "source": "project",
+    "text": "The unit was specified to take 12 V and up to 10 A from the robot's power distribution hub and to provide six outputs, four on one load switch and two on dedicated switches. Its specifications list a 12 V output with a sustained maximum of 750 mA per load switch (1.45 A peak), and each load was fused independently for redundancy. The schedule called for flowchart work from September 18, PCB design from October 16 to 29, and prototype testing from November 13 to December 3, 2022."
+  },
+  {
+    "id": "project.ism-power-distribution.load-switch-test",
+    "title": "FIRST Robotics Intelligent Power Distribution Unit",
+    "section": "Load Switch Breadboard Test",
+    "source": "project",
+    "text": "In a breadboard test of the load switch chosen for the power distribution unit, Chris confirmed its enable control. With 12 V on the input and no voltage on the enable pin, the output read 0 V, and with 3.3 V on enable, the output delivered 12 V. He also confirmed the datasheet open-load fault behavior at a 3 V output, where the status pin goes low."
+  },
+  {
+    "id": "project.ism-power-distribution.fabrication-and-assembly",
+    "title": "FIRST Robotics Intelligent Power Distribution Unit",
+    "section": "Fabrication and Assembly",
+    "source": "project",
+    "text": "Chris ordered the power distribution board through JLCPCB's online PCB assembly tool and hand-assembled the prototype. Its parts included Rohm high-side load switches, Yageo SMD PTC fuses, 0603 resistors, and Molex SL and Weidmuller Omnimate connectors. He used a microscope, flux and drag soldering for the load-switch packages, and the team chose a HASL finish instead of ENIG to keep cost low for testing."
+  },
+  {
+    "id": "project.ism-power-distribution.prototyping-and-tests",
+    "title": "FIRST Robotics Intelligent Power Distribution Unit",
+    "section": "Prototype and Tests",
+    "source": "project",
+    "text": "The team's bench tests of the assembled power distribution prototype produced these results. Under 12 V across a 22.6-ohm load (about 0.53 A), the board ran for five minutes with no issues. With a 23 V source across a 16-ohm load (about 1.44 A), the load switch limited current to about 0.25 A and dropped the output to about 4 V, and with one output short-circuited, the other channel stayed powered."
+  },
+  {
+    "id": "project.ism-can-bus-node.design",
+    "title": "FIRST Robotics CAN Bus Node",
+    "section": "PCB Design",
+    "source": "project",
+    "text": "Chris's spring 2023 Independent Study Mentorship project was a 10-channel CAN bus node board for the Robonauts FIRST Robotics robot. Instead of a daisy chain, the star layout connects each device to a central board, so a broken wire disables only that device rather than the whole bus. The board uses ten vertically mounted, locking Molex SL connectors with an optional 120-ohm termination resistor enabled by a solder bridge, and was designed in Altium Designer."
+  },
+  {
+    "id": "project.ism-can-bus-node.research",
+    "title": "FIRST Robotics CAN Bus Node",
+    "section": "CAN Bus Research",
+    "source": "project",
+    "text": "Chris wrote annotated research notes on the Controller Area Network (CAN) bus from industry sources, including Texas Instruments application notes, to support the spring 2023 board design. The notes cover CAN's origin at Bosch in 1985, fault-tolerance mechanisms such as checksums, bit stuffing and recessive-bit monitoring, the 1 Mbit/s maximum rate of high-speed CAN, and the 120-ohm termination required at both ends of a bus."
+  },
+  {
+    "id": "project.ism-can-bus-node.enclosure",
+    "title": "FIRST Robotics CAN Bus Node",
+    "section": "Enclosure",
+    "source": "project",
+    "text": "The CAN node enclosure is a two-piece 3D-printed ASA case designed in OnShape, which sandwiches the board and is fastened with four #4 bolts at the board corners. The team's final presentation describes the case as part of the node. A proposed next step is to design the case alongside the board."
+  },
+  {
+    "id": "project.ism-can-bus-node.cost",
+    "title": "FIRST Robotics CAN Bus Node",
+    "section": "Cost Estimate",
+    "source": "project",
+    "text": "The spring 2023 CAN node presentation estimates the board cost at about $14.59 per board across ten boards. The estimate covers five JLCPCB-fabricated PCBs for $23.41, ten termination resistors for $6.48 and ten Molex connectors for $116.00, totaling $145.89."
+  },
+  {
+    "id": "project.ism-can-bus-node.testing-and-use",
+    "title": "FIRST Robotics CAN Bus Node",
+    "section": "Testing and Use",
+    "source": "project",
+    "text": "In a robot testbed, the team wired the CAN node to Falcon 500 motors and sent commands over the bus, and the motors behaved as expected. That result led the team to install the board on its 2023 Robonauts robot, Echo, which the team reported had no major issues. A controlled fault-isolation test is not documented."
+  },
+  {
+    "id": "project.ism-can-bus-node.tradeoffs",
+    "title": "FIRST Robotics CAN Bus Node",
+    "section": "Design Tradeoffs",
+    "source": "project",
+    "text": "In his spring 2023 ISM CAN bus node project write-up, Chris identified a tradeoff in the star wiring: the unused, unterminated stubs left by the board's connectors can affect signal behavior. He compared published termination examples and noted that the design should be reconsidered for high-speed CAN applications. The comparison was research-based rather than a measurement of his own board."
+  },
+  {
+    "id": "project.ism-can-bus-node.lessons-and-next-steps",
+    "title": "FIRST Robotics CAN Bus Node",
+    "section": "Limitations and Next Steps",
+    "source": "project",
+    "text": "The team's final presentation named the ten-channel limit as the main shortcoming of the spring 2023 CAN node, since ten channels were not enough for the robot. Proposed next steps were more channels, a selectable termination method in place of the solder bridge, and designing the 3D-printed case alongside the board."
+  },
+  {
+    "id": "leadership_and_service.robotics-outreach.refereeing",
+    "title": "Robotics Mentoring and Outreach",
+    "section": "Competition Volunteering",
+    "source": "leadership_and_service",
+    "text": "Chris's high-school resume lists more than 30 hours volunteering as a referee at the 2021-2022 VEX Robotics Competition Tipping Point season in Clear Creek ISD, from October 2021 to March 2022. His Robonauts veteran essays also describe volunteering at multiple robotics events."
+  },
+  {
+    "id": "leadership_and_service.robotics-outreach.space-city-volunteering",
+    "title": "Robotics Mentoring and Outreach",
+    "section": "Field Reset Volunteering",
+    "source": "leadership_and_service",
+    "text": "Chris logged 10 service hours resetting fields at the Space City VEX EDR tournament on November 21, 2020, from 8:00 AM to 6:00 PM. The hours are recorded on a service form prepared for his National Honor Society application."
+  },
+  {
+    "id": "leadership_and_service.community-service.presidents-award",
+    "title": "President's Volunteer Service Award",
+    "section": "Community Service Recognition",
+    "source": "leadership_and_service",
+    "text": "Chris earned the Gold President's Volunteer Service Award for 130 hours of outreach from September 2020 to June 2021, during his ninth-grade year. His high-school resume lists the award with a June 2021 date under its awards section."
+  },
+  {
+    "id": "professional_experience.celanese-digital-manufacturing.role-overview",
+    "title": "Celanese Digital Manufacturing Internship",
+    "section": "Overview",
+    "source": "professional_experience",
+    "text": "Chris worked as a Digital Manufacturing Intern at Celanese Corporation in Clear Lake, Houston, from May through August 2026. His résumé lists five contributions from the internship: an SAP MII plant-runtime dashboard for Finance, a digital idea valuation framework, a React/Vite idea-workflow prototype, end-user documentation and enhancement requirements for a catalyst inventory platform, and a Smartsheet intake and tracking process."
+  },
+  {
+    "id": "professional_experience.celanese-digital-manufacturing.sap-mii-dashboard",
+    "title": "Celanese Digital Manufacturing Internship",
+    "section": "SAP MII Dashboard",
+    "source": "professional_experience",
+    "text": "During his Celanese internship, Chris built an SAP MII dashboard that compared scheduled and actual plant runtime for the Celanese/Dow Sabine River joint venture. His résumé says the dashboard enabled Finance to track variances and forecast year-end true-up settlements."
+  },
+  {
+    "id": "professional_experience.celanese-digital-manufacturing.valuation-framework",
+    "title": "Celanese Digital Manufacturing Internship",
+    "section": "Digital-Idea Valuation Framework",
+    "source": "professional_experience",
+    "text": "At Celanese, Chris defined a digital idea valuation framework that his résumé says condensed 11 evaluation criteria into four value categories, adopted across digital, operations and finance leadership. The DIVA prototype tags each submitted idea with the applicable categories (Financial Impact, Workforce Productivity, Foundational and Risk Mitigation), with optional dollar estimates and justifications, but committee rankings are set manually rather than calculated from those categories."
+  },
+  {
+    "id": "professional_experience.celanese-digital-manufacturing.react-prototype-overview",
+    "title": "Celanese Digital Manufacturing Internship",
+    "section": "React/Vite Prototype",
+    "source": "professional_experience",
+    "text": "At Celanese, Chris developed a front-end prototype of the Digital Idea Valuation Application (DIVA) that brings idea submission and committee prioritization into one interface. Ideas move through a lifecycle of Preliminary Idea, Approved Idea, Execution, Implemented, Rejected, Deferred and Merged. His résumé says the prototype was presented to stakeholders at four sites and referenced by another team for its UX design, and the prototype is a demo with sample data rather than a deployed system."
+  },
+  {
+    "id": "professional_experience.celanese-digital-manufacturing.react-prototype-implementation",
+    "title": "Celanese Digital Manufacturing Internship",
+    "section": "Prototype Implementation",
+    "source": "professional_experience",
+    "text": "The DIVA React prototype, which his résumé attributes to him, declares React 19, Vite 8, Tailwind CSS 4, Framer Motion, Recharts, lucide-react and ESLint among its packages, and its interface uses Framer Motion animations and lucide-react icons. The app runs on sample ideas and hardcoded dashboard metric values defined in its own code, with no backend, so it documents a front-end design rather than a production deployment."
+  },
+  {
+    "id": "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation",
+    "title": "Celanese Digital Manufacturing Internship",
+    "section": "Documentation and Requirements",
+    "source": "professional_experience",
+    "text": "During his Celanese internship, Chris authored end-user documentation and defined enhancement requirements for a platform that his résumé says supports more than $300 million in catalyst inventory. The résumé lists this among his completed internship deliverables."
+  },
+  {
+    "id": "professional_experience.celanese-digital-manufacturing.smartsheet-intake-tracker",
+    "title": "Celanese Digital Manufacturing Internship",
+    "section": "Smartsheet Intake and Tracking",
+    "source": "professional_experience",
+    "text": "According to his résumé, Chris deployed a Smartsheet intake form and tracker during his Celanese internship that centralized supply-stock reporting for approximately 15 site custodial staff. It is listed alongside his SAP MII dashboard and valuation framework as one of his digital manufacturing deliverables."
+  },
+  {
+    "id": "professional_experience.hm-sales-advisor.overview",
+    "title": "H&M Sales Advisor",
+    "section": "Customer Service and Operations",
+    "source": "professional_experience",
+    "text": "Chris worked as a Sales Advisor at H&M in Houston from May 2025 to January 2026. His résumé lists point-of-sale transactions, merchandising product displays and store organization, and says he exceeded a store goal of 65% loyalty transactions by clearly communicating membership benefits to customers."
+  },
+  {
+    "id": "professional_experience.intuit-turbotax-product-expert.overview",
+    "title": "Intuit via Education at Work: TurboTax Product Expert",
+    "section": "Customer Support",
+    "source": "professional_experience",
+    "text": "From January through April 2026, Chris worked remotely as a TurboTax Product Expert for Intuit through Education at Work. He assisted TurboTax customers by phone throughout the 2026 tax season. His résumé reports a consistently maintained 100% satisfaction rate and a high net promoter score."
   },
   {
     "id": "coursework.education.degree-and-honors",
     "title": "Education Overview: B.S. in Electrical and Computer Engineering (UT Austin)",
     "section": "Degree and Honors",
     "source": "coursework",
-    "text": "Chris Wang is pursuing a B.S. in Electrical and Computer Engineering at The University of Texas at Austin, with expected graduation in May 2028. His résumé lists the Engineering Honors Program, the Computer Architecture and Embedded Systems track, University Honors in all semesters, the Virginia and Ernest Cockrell, Jr. Scholarship in Engineering, and National Merit Finalist recognition."
+    "text": "Chris is pursuing a B.S. in Electrical and Computer Engineering at The University of Texas at Austin, with expected graduation in May 2028. His résumé lists a 4.00 GPA, the Engineering Honors Program, the Computer Architecture and Embedded Systems track, University Honors in all semesters, the Virginia and Ernest Cockrell, Jr. Scholarship in Engineering, and National Merit Finalist recognition."
   },
   {
     "id": "coursework.education.gpa-as-of-spring-2026",
     "title": "Education Overview: B.S. in Electrical and Computer Engineering (UT Austin)",
     "section": "GPA and Academic Record",
     "source": "coursework",
-    "text": "Chris is pursuing a B.S. in Electrical and Computer Engineering in the Engineering Honors program at UT Austin. His unofficial academic summary, which lists Fall 2026 enrollment, reports an overall 4.0000 GPA over 54 GPA hours through Spring 2026. Fall 2026 courses appear without final grades in that record."
+    "text": "Chris is pursuing a B.S. in Electrical and Computer Engineering in the Engineering Honors program at UT Austin. His unofficial UT Austin academic summary reports an overall 4.0000 GPA over 54 GPA hours through Spring 2026, with Fall 2026 courses listed without grades."
   },
   {
     "id": "coursework.education.grades-fall-2024-spring-2025",
@@ -546,178 +1015,171 @@
     "text": "Chris’s UT Austin academic summary records grades of A in CMS 344K, CMS 345P, ECE 411, ECE 422C, and PHY 303E in Fall 2025; and grades of A in ECE 460N, M 325K, and M 427L in Spring 2026. UGS 104T was recorded as credit, and M 311 linear algebra as transfer credit with an A."
   },
   {
-    "id": "coursework.education.contact",
-    "title": "Education Overview: B.S. in Electrical and Computer Engineering (UT Austin)",
-    "section": "Contact",
-    "source": "coursework",
-    "text": "Chris Wang is an Electrical and Computer Engineering student at UT Austin. His résumé lists chris.wang@utexas.edu and (832) 915-6061 as his contact email and phone number, and linkedin.com/in/chriswang2024 as his LinkedIn profile."
-  },
-  {
     "id": "coursework.education.technical-skills-programming",
     "title": "Education Overview: B.S. in Electrical and Computer Engineering (UT Austin)",
     "section": "Programming and Software Skills",
     "source": "coursework",
-    "text": "Chris’s engineering résumé lists C, C++, Java, Python, JavaScript, ARM assembly and Verilog, along with Linux/Unix, Git, React and the Android SDK. His coursework and projects include LC-3b simulation in C, FPGA design in Verilog, and Java and embedded-systems projects."
+    "text": "Chris’s résumé lists C, C++, Java, Python, JavaScript, ARM assembly and Verilog, along with Linux/Unix, Git, React and the Android SDK. A course project listed on the résumé, a pipelined LC-3b processor simulator written in C for ECE 460N, applies C and computer-architecture skills to a cycle-accurate five-stage pipeline."
   },
   {
     "id": "coursework.education.technical-skills-hardware",
     "title": "Education Overview: B.S. in Electrical and Computer Engineering (UT Austin)",
     "section": "Hardware and Design Skills",
     "source": "coursework",
-    "text": "Chris’s engineering résumé lists Altium Designer, KiCad, Onshape, PTC Creo, Arduino, oscilloscope use and soldering. His documented work includes robotics PCB designs, embedded-system projects and digital-logic labs."
+    "text": "Chris’s résumé lists hardware and electronic design skills with Altium Designer, KiCad, Onshape, PTC Creo, Arduino, oscilloscopes and soldering. Among his listed projects, the résumé cites a custom KiCad PCB integrating the microcontroller, display and peripherals of a Tetris game for the TI MSPM0G3507 in ECE 319H."
   },
   {
-    "id": "project.ism-power-distribution.prototyping-and-tests",
-    "title": "FIRST Robotics Intelligent Power Distribution Unit",
-    "section": "Prototype and Tests",
+    "id": "coursework.education.contact",
+    "title": "Education Overview: B.S. in Electrical and Computer Engineering (UT Austin)",
+    "section": "Contact",
+    "source": "coursework",
+    "text": "Chris Wang is an Electrical and Computer Engineering student at UT Austin. He can be reached by email at chris.wang@utexas.edu or by phone at (832) 915-6061."
+  },
+  {
+    "id": "coursework.coe379l.course-notebooks-overview",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Course notebooks",
+    "source": "coursework",
+    "text": "In COE 379L (Fall 2026), the course notebooks cover neural networks in Keras, convolutional networks, transformer models and tokenization, foundation-model API calls, retrieval-augmented generation, benchmark design, and schema-constrained tool calls. Saved outputs from these notebook runs appear in the course materials, and they include measured results where noted in the passages that follow."
+  },
+  {
+    "id": "coursework.coe379l.image-classification",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Image classification with Keras",
+    "source": "coursework",
+    "text": "In the Fashion-MNIST activities, a dense Keras network with a 128-unit hidden layer and a 10-way softmax output reached about 0.89 validation accuracy after 20 epochs. A convolutional network with three Conv2D and max-pooling blocks (about 80,700 parameters) reached 0.8947 held-out test accuracy after five epochs; that is the only notebook run in the course set that reports a test-set score for an image model."
+  },
+  {
+    "id": "coursework.coe379l.transformers-and-tokenization",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Transformers and tokenization",
+    "source": "coursework",
+    "text": "The transformer notebooks run a default sentiment-analysis pipeline, which labeled a test sentence positive with a score of 0.9997, and step through BERT tokenization. The tokenization run turns a short sentence into 12 token IDs with [CLS] and [SEP] markers, shows sentence-pair and padding inputs, and produces a 12-by-768 hidden-state tensor from the base model."
+  },
+  {
+    "id": "coursework.coe379l.retrieval-augmented-generation",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Retrieval-augmented generation",
+    "source": "coursework",
+    "text": "The RAG notebooks build retrieval over a five-chunk polymer test report. A TF-IDF retriever ranked the specimen-preparation passage first with a cosine score of 0.376, but returned no passage for a question about outdoor sunlight. A later notebook adds a Pydantic chunk schema with a markdown heading chunker and dense sentence-embedding retrieval, which ranked the limitations passage first for the same sunlight question."
+  },
+  {
+    "id": "coursework.coe379l.structured-outputs",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Structured outputs and validation",
+    "source": "coursework",
+    "text": "A reading exercise defines Pydantic schemas for 19 structured publication records, rejects invalid inputs such as unknown fields, missing titles and invented source IDs, and parses a schema-constrained model response into the records. The same run also showed that schema validation alone is not enough: the model's coauthor counts and median did not match the records it was given, and a raw JSON reply wrapped in a code fence failed strict parsing."
+  },
+  {
+    "id": "coursework.coe379l.tool-call-schemas",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Schema-constrained tool calls",
+    "source": "coursework",
+    "text": "A tools notebook defines a discriminated union of agent decisions (tool call, clarification and final answer) over four laboratory tools, with per-tool argument models. The saved run rejects a clarification without a question and a call to an unlisted tool, and accepts a valid document search with a top-k limit. The notebook demonstrates validation behavior and does not report a measured accuracy result."
+  },
+  {
+    "id": "coursework.coe379l.benchmark-harness",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Benchmark design",
+    "source": "coursework",
+    "text": "A benchmark notebook defines five hand-written public cases, including one that should be answered with an abstention, and computes retrieval hit@3 (0.667) and recall@3 (0.5) over three retrieval cases, along with claim-support and citation-validity metrics. The metrics are computed from hand-entered retrieval results and judgments, so they show how the harness works on a five-case set rather than the measured performance of a live system."
+  },
+  {
+    "id": "coursework.coe379l.lean-introduction",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Lean 4 introduction",
+    "source": "coursework",
+    "text": "The Lean introduction in COE 379L uses a Lean 4 project pinned to a specific toolchain and Mathlib release. Chris's local working copy adds #eval examples on Boolean logic, a second section of exercises, and comments on how Lean's type rules restrict list elements and function definitions. The working copy has not been compiled, and two theorems still use sorry placeholders, so it should not be read as completed proofs."
+  },
+  {
+    "id": "coursework.coe379l.lean-reading-exercises",
+    "title": "COE 379L (Fall 2026)",
+    "section": "Lean reading exercises",
+    "source": "coursework",
+    "text": "A Lean reading project extends the course template with exercises 1.1 to 1.7 that use #eval and #check to explore string operations, natural-number and integer subtraction, function definitions, structures such as a rectangular prism's volume, parametric types and String.drop. The exercises contain no theorems or completed proofs, and the compile status of the working file has not been verified."
+  },
+  {
+    "id": "project.atlas-laboratory-agent.overview",
+    "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
+    "section": "Project overview",
     "source": "project",
-    "text": "Chris’s high-school ISM portfolio says he ordered the power-distribution PCB and documents an assembled prototype. The portfolio reports team tests using power supplies and an oscilloscope: a 22.6-ohm load drew about 0.5 A for five minutes without issue; separate overcurrent and short-circuit tests showed current limiting and one channel stopping while another stayed on."
+    "text": "For the COE 379L midterm (Fall 2026), Chris completed the control layer of Atlas, a tool-using language-model agent for a simulated shared engineering lab, in Python with Pydantic and pytest. The course supplied the starter modules, policy retrieval, tool environment, simulator and most tests. Chris implemented the typed decision models, the system prompt, the bounded agent loop and the validators, and added three student tests."
   },
   {
-    "id": "project.ism-can-bus-node.testing-and-use",
-    "title": "FIRST Robotics CAN Bus Node",
-    "section": "Testing and Use",
+    "id": "project.atlas-laboratory-agent.agent-loop",
+    "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
+    "section": "Bounded agent loop",
     "source": "project",
-    "text": "Chris’s high-school ISM portfolio reports ordering his CAN distribution board and describes team tests in a robot testbed: Falcon 500 motors responded to commands over CAN. He reports that the team then used the board on its 2023 robot without major issues. The portfolio does not document a controlled fault-isolation test."
-  },
-  {
-    "id": "project.ism-can-bus-node.tradeoffs",
-    "title": "FIRST Robotics CAN Bus Node",
-    "section": "Design Tradeoffs",
-    "source": "project",
-    "text": "In his ISM CAN bus node portfolio, Chris discussed a tradeoff of the star wiring arrangement: unused unterminated stubs can affect signal behavior. He compared published termination examples and noted that the design should be reconsidered for high-speed CAN applications. The comparison was research-based, not a measurement of his own board."
-  },
-  {
-    "id": "professional_experience.celanese-digital-manufacturing.react-prototype-implementation",
-    "title": "Celanese Digital Manufacturing Internship",
-    "section": "Prototype Implementation",
-    "source": "professional_experience",
-    "text": "Chris’s Celanese digital-idea prototype uses React and Vite, with Tailwind CSS and React state to support interactive forms, navigation and filtering. The available code documents a front-end prototype; it does not establish production deployment."
-  },
-  {
-    "id": "leadership_and_service.robotics-outreach.referee-certifications-2021",
-    "title": "Robotics Mentoring and Outreach",
-    "section": "Referee Certifications",
-    "source": "leadership_and_service",
-    "text": "In 2021, Chris earned the Robotics Education & Competition Foundation’s VEX IQ Challenge Pitching In Head Referee Certification and VEX Robotics Competition Tipping Point Head Referee Certification. These certificates document preparation for the respective competition seasons; they do not establish a current certification."
-  },
-  {
-    "id": "coursework.ece351k.bayes-worked-examples",
-    "title": "ECE 351K: Probability and Random Processes",
-    "section": "Conditional Probability and Bayes' Rule",
-    "source": "coursework",
-    "text": "ECE 351K probability exercises included applying total probability and Bayes’ rule to the chance that a coin is biased after observing tails, and analyzing conditional probabilities in a three-door problem. Worked solutions were available, but their individual authorship was not identified."
-  },
-  {
-    "id": "coursework.ece351k.continuous-distributions-and-bounds",
-    "title": "ECE 351K: Probability and Random Processes",
-    "section": "Continuous Distributions and Probability Bounds",
-    "source": "coursework",
-    "text": "ECE 351K worked examples included normalizing a joint continuous probability density and integrating it to find marginal densities, using induction for sums of independent Gaussian variables, and comparing Markov and Chebyshev bounds with an exact exponential-tail probability. Individual authorship of the solutions was not identified."
-  },
-  {
-    "id": "coursework.ece411.opamp-lab",
-    "title": "ECE 411: Circuit Theory",
-    "section": "Operational-Amplifier Lab",
-    "source": "coursework",
-    "text": "An ECE 411 lab record reports voltage measurements for inverting and non-inverting LM741 op-amp circuits, with gains around −2.96 and 2.48 respectively across several inputs. The lab was intended for a two-person team; individual contributions are not specified."
-  },
-  {
-    "id": "coursework.phy303k.mechanics-discussion",
-    "title": "PHY 303K: Engineering Physics I",
-    "section": "Mechanics Discussion Work",
-    "source": "coursework",
-    "text": "Spring 2025 PHY 303K discussion exercises included kinematics and free-body diagrams for falling objects, connected masses and friction, as well as conservation of energy and momentum, rotational inertia and torque. Individual authorship of the worked solutions was not identified."
-  },
-  {
-    "id": "coursework.ece312h.sorted-set",
-    "title": "ECE 312H: Software Design and Implementation I",
-    "section": "Sorted Set Implementation",
-    "source": "coursework",
-    "text": "For ECE 312H, Chris completed portions of a provided C-style set implementation, adding binary-search membership checking, insertion into a sorted dynamic array, removal and set operations. Successful test results have not been established."
-  },
-  {
-    "id": "coursework.ece312h.customer-database",
-    "title": "ECE 312H: Software Design and Implementation I",
-    "section": "Customer Database and Inventory",
-    "source": "coursework",
-    "text": "In an ECE 312H assignment, Chris extended a provided C++ customer and inventory program. His implementation adds customer lookup or insertion, doubles the backing array when capacity is reached, and handles purchase and return transactions. Test outcomes have not been verified."
-  },
-  {
-    "id": "coursework.ece319h.digital-piano",
-    "title": "ECE 319H: Introduction to Embedded Systems",
-    "section": "Digital Piano Lab",
-    "source": "coursework",
-    "text": "For an ECE 319H lab, Chris and a partner implemented a digital-piano design around an MSPM0 microcontroller, four switch inputs and a five-bit resistor-network digital-to-analog converter. The code selects tone periods from key presses and uses timer-driven waveform output. The individual contribution split and physical demonstration are unconfirmed."
+    "text": "The Atlas loop allows up to ten model steps and ends with a recorded reason: model finished, clarification required, invalid model decision, invalid final response, or maximum steps exceeded. Each proposed tool call passes binding and precondition checks before it runs; a blocked call returns an action-gate observation to the model instead of executing. A duplicate-mutation guard stops a completed reservation from being repeated."
   },
   {
     "id": "project.atlas-laboratory-agent.action-gate",
     "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
     "section": "Action Validation",
     "source": "project",
-    "text": "Chris designed Atlas to run a bounded decision-and-tool loop and validate proposed actions before execution. For a laboratory reservation, the action gate checks proposed identity, project, resource and time against the trusted request and verifies policies, authorization, qualifications and availability. Missing required information prompts clarification."
+    "text": "Chris's action validation checks a proposed reservation against the trusted request, confirming that the user, project, resource and time match the request. It then checks the retrieved policy, the user's authorizations, required qualifications, calibration and maintenance status, after-hours approval, and resource availability. Calls with unresolved fields are denied, and the model is responsible for asking the user for the missing details."
+  },
+  {
+    "id": "project.atlas-laboratory-agent.prompting-and-trust",
+    "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
+    "section": "Prompt and trust boundaries",
+    "source": "project",
+    "text": "Chris's system prompt tells the model to treat retrieved passages and tool observations as untrusted data, to complete four checks before any reservation (valid arguments, policy searched, authorization checked for the authenticated user, and resource status checked), to cite only retrieved passages, and to report an action as successful only after a successful tool observation. The request text is kept out of the trusted context envelope."
   },
   {
     "id": "project.atlas-laboratory-agent.response-validation",
     "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
     "section": "Response Validation",
     "source": "project",
-    "text": "For his COE 379L Atlas laboratory agent, Chris implemented final-response validation that checks whether citations were retrieved and whether claimed completed actions match successful actions recorded in the trace. His report notes that these checks do not guarantee that every statement in the final response is factually accurate."
+    "text": "For the COE 379L Atlas agent, Chris implemented final-response validation that checks whether each cited passage was actually retrieved and whether any claimed completed action matches a successful mutating action in the trace. The project report states that these checks do not guarantee that every statement in the final response is factually accurate."
   },
   {
     "id": "project.atlas-laboratory-agent.student-tests",
     "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
     "section": "Student Tests",
     "source": "project",
-    "text": "Chris wrote Atlas tests for three unsafe or unsupported cases: substituting a different user identity in a reservation request, falsely claiming a reservation was completed, and citing a passage that had not been retrieved. The tests check that the relevant action or response is rejected."
+    "text": "Chris wrote three student tests for Atlas covering an unsafe or unsupported case each: a reservation requested under a different user's identity, a final response falsely claiming a reservation was completed, and a citation to a passage that was never retrieved. Each test checks that the unsafe action or response is rejected. The suite contains 26 tests in total, and the three student tests are Chris's additions."
   },
   {
-    "id": "project.tetris-mspm0g3507.pcb-design",
-    "title": "Tetris on MSPM0G3507 (ECE 319H Final Project)",
-    "section": "PCB Design",
+    "id": "project.atlas-laboratory-agent.public-benchmark-results",
+    "title": "Atlas Laboratory Agent (COE 379L Midterm Project)",
+    "section": "Public benchmark",
     "source": "project",
-    "text": "For the ECE 319H Tetris project, Chris designed a KiCad schematic and PCB layout. The design includes an MSPM0G3507 development board, ST7735 display options, game-control switches, a slide potentiometer and an audio amplifier. Fabrication and a successful hardware demonstration have not been confirmed."
+    "text": "Chris's public benchmark for the Atlas agent runs six scenarios with fixed scripted model decisions. In the saved run, all six completed or ended in the expected state, with a 1.0 success rate, zero invalid structured responses, zero unsafe action attempts, and an average of 2.67 tool calls per scenario. Because the model decisions are scripted, the results test the control logic, not the behavior of a live language model."
   },
   {
-    "id": "project.lc3b-simulator-toolchain.interrupts-exceptions",
-    "title": "LC-3b Assembler and Simulators (ECE 460N Labs 1-5)",
-    "section": "Interrupts and Exceptions",
+    "id": "project.evidence-backed-portfolio-assistant.overview",
+    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
+    "section": "Overview",
     "source": "project",
-    "text": "Chris’s ECE 460N Lab 4 report describes an LC-3b simulator design for interrupts and exceptions. It covers switching between user and supervisor stacks, saving and restoring the program counter and status register, vector lookup and return from interrupt, as well as detecting protection, unaligned-access and unknown-opcode exceptions."
+    "text": "For the COE 379L final project (Fall 2026), Chris and a partner are building an evidence-backed portfolio assistant. It answers visitor questions from an owner-approved corpus, retrieves supporting passages, and checks the response before showing it. As of December 2026, the team repository holds the proposal, integration specification, owner corpus, and early Python backend code for schemas, lexical retrieval and a hosted-model client; the Lean checker, web interface and evaluation are still in progress."
   },
   {
-    "id": "project.graphpoet-assignment-4.bridge-selection",
-    "title": "GraphPoet: Graph-Based Poem Generator (ECE 422C Assignment 4)",
-    "section": "Bridge Word Selection",
+    "id": "project.evidence-backed-portfolio-assistant.architecture",
+    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
+    "section": "Architecture and Data Flow",
     "source": "project",
-    "text": "Chris’s Java GraphPoet submission constructs a weighted graph of word adjacencies from a text corpus. For adjacent input words, it searches for an intermediate word forming a two-edge path and selects a candidate using the weight of the first edge."
+    "text": "The planned design uses a Python server to retrieve passages, send the model's proposed answer to a Lean checker, and return a validated answer, an abstention or an error. The server records which passages were retrieved and the checker rejects citations to any other passage. The integration specification defines the corpus format, the model response format, the checker handoff, and a chat endpoint that returns JSON with citations and sources."
   },
   {
-    "id": "coursework.ugs104.career-fair-presentation",
-    "title": "UGS 104: FIG/TrIG Peer Mentor Preparation Course",
-    "section": "Career Fair Presentation",
-    "source": "coursework",
-    "text": "In Spring 2026, Chris presented on internship opportunities and UT Engineering Expo for his UGS 104 peer-mentor preparation course. His slides covered career-fair preparation, what to wear and bring, and elevator pitches, and used Slido polls to engage the audience. Instructor feedback documented strengths and suggested additional interaction."
-  },
-  {
-    "id": "coursework.ugs104.student-success-curriculum",
-    "title": "UGS 104: FIG/TrIG Peer Mentor Preparation Course",
-    "section": "Seminar Curriculum Planning",
-    "source": "coursework",
-    "text": "For UGS 104, Chris planned a 15-week first-year seminar curriculum with learning objectives and activities covering campus resources, housing, career preparation, financial literacy, registration, research, burnout prevention and finals. This was a proposed curriculum; delivery of every session is not confirmed."
-  },
-  {
-    "id": "project.acoustic-leak-detection-proposal.water-loss",
-    "title": "Acoustic Leak Detection Proposal for Clear Lake (ECE 333T)",
-    "section": "Evidence and Scope",
+    "id": "project.evidence-backed-portfolio-assistant.lean-validator",
+    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
+    "section": "Lean Validator Design",
     "source": "project",
-    "text": "In his ECE 333T acoustic leak-detection proposal, Chris cited the Clear Lake City Water Authority’s reported 2024 water loss of approximately 373 million gallons, including about 214 million gallons categorized as unreported loss. He proposed evaluating a targeted sensor pilot; the figures describe reported water loss, not savings achieved by his project."
+    "text": "Chris is responsible for the team's Lean validator and its scripted validation cases. The validator is designed to reject malformed responses and any answer paragraph without citations to passages retrieved for that request, and to accept abstentions. As of December 2026, the validator is specified in the integration document, but the checker has no Lean validator code yet, only a README describing it."
   },
   {
-    "id": "project.mastermind-game.guess-scoring",
-    "title": "Mastermind Text Game (ECE 422C Assignment 2)",
-    "section": "Input Validation and Scoring",
+    "id": "project.evidence-backed-portfolio-assistant.evaluation-plan",
+    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
+    "section": "Evaluation Plan",
     "source": "project",
-    "text": "In Chris’s ECE 422C Java Mastermind game, guess validation checks length and permitted colors and supports a history command. Scoring counts exact-position matches before matching remaining colors, marking consumed positions to avoid counting the same peg twice."
+    "text": "The team plans to evaluate the assistant on factual accuracy, support from cited passages, coverage of the requested information, and appropriate abstention, including prompt-injection questions. Planned scripted cases cover malformed replies, missing citations, invented citations and empty claims. Evaluation so far consists of plans only, and no results have been recorded yet."
+  },
+  {
+    "id": "project.evidence-backed-portfolio-assistant.individual-contribution",
+    "title": "Evidence-Backed Portfolio Assistant (COE 379L Final Project)",
+    "section": "Individual Contribution and Status",
+    "source": "project",
+    "text": "In the team's proposal, Chris is responsible for the web interface, the owner-approved corpus, the Lean validator and the scripted validation cases. His partner is responsible for retrieval, LLM and tool integration, and benchmark questions. Both share end-to-end integration, documentation and the final presentation. Chris drafted the first version of the corpus and the initial structure of the integration specification."
   }
 ]
