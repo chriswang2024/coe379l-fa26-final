@@ -1033,7 +1033,63 @@
     "title": "Education Overview: B.S. in Electrical and Computer Engineering (UT Austin)",
     "section": "Contact",
     "source": "coursework",
-    "text": "Chris Wang is an Electrical and Computer Engineering student at UT Austin. He can be reached by email at chris.wang@utexas.edu or by phone at (832) 915-6061."
+    "text": "Chris Wang is an Electrical and Computer Engineering student at UT Austin. He can be reached by email at chris.wang@utexas.edu."
+  },
+  {
+    "id": "career_preferences.job-search.internship-format",
+    "title": "Job Search Preferences",
+    "section": "Internship and Co-op Format",
+    "source": "career_preferences",
+    "text": "Chris is looking for a summer internship and prefers that format. Chris is also open to a co-op in any semester."
+  },
+  {
+    "id": "career_preferences.job-search.availability",
+    "title": "Job Search Preferences",
+    "section": "Availability",
+    "source": "career_preferences",
+    "text": "Chris is available for a Summer 2027 internship or for a co-op starting in any semester. Chris has no commitments for Spring 2027, Summer 2027 or Fall 2027."
+  },
+  {
+    "id": "career_preferences.job-search.work-authorization",
+    "title": "Job Search Preferences",
+    "section": "Work Authorization and Security Clearance",
+    "source": "career_preferences",
+    "text": "Chris is a U.S. citizen and does not need employer sponsorship for an internship or a job. Chris does not currently hold a U.S. security clearance and is not aware of any reason that would prevent obtaining one."
+  },
+  {
+    "id": "career_preferences.job-search.relocation",
+    "title": "Job Search Preferences",
+    "section": "Relocation",
+    "source": "career_preferences",
+    "text": "Chris is open to relocating for an internship or a job, either for the summer only or permanently."
+  },
+  {
+    "id": "career_preferences.job-search.work-arrangement-and-travel",
+    "title": "Job Search Preferences",
+    "section": "Work Arrangement and Travel",
+    "source": "career_preferences",
+    "text": "Chris is open to remote, hybrid and on-site work, and is open to traveling for work."
+  },
+  {
+    "id": "career_preferences.job-search.compensation",
+    "title": "Job Search Preferences",
+    "section": "Compensation",
+    "source": "career_preferences",
+    "text": "Chris prefers to discuss compensation directly with an employer."
+  },
+  {
+    "id": "career_preferences.job-search.references",
+    "title": "Job Search Preferences",
+    "section": "References",
+    "source": "career_preferences",
+    "text": "References for Chris are available on request."
+  },
+  {
+    "id": "career_preferences.job-search.languages",
+    "title": "Job Search Preferences",
+    "section": "Languages",
+    "source": "career_preferences",
+    "text": "English is Chris's only language."
   },
   {
     "id": "coursework.coe379l.course-notebooks-overview",

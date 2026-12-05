@@ -1,8 +1,8 @@
-# Evidence-Backed Portfolio Assistant
-
-COE 379L final project, Fall 2026 · Chris Wang and Aashvi Maithani
+# Proofolio
 
 An evidence-backed portfolio chatbot using retrieval augmented generation and a Lean validator.
+
+Fall 2026 COE 379L final project by Chris Wang and Aashvi Maithani
 
 ## Project Structure
 
