@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proofolio · Chris Wang</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/chat.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-content">
+        <a class="wordmark" href="/">Proofolio</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="welcome" class="welcome" aria-labelledby="welcome-title">
+        <h1 id="welcome-title">Ask anything about Chris's portfolio</h1>
+        <p>Explore Chris's past experiences, projects, coursework, and many other topics. Just start by asking a question!</p>
+      </section>
+
+      <div id="conversation" role="log" aria-label="Conversation"></div>
+
+      <form id="chat-form" class="composer">
+        <label class="sr-only" for="question">Your question</label>
+        <textarea id="question" name="question" rows="2" required placeholder="Ask a question…"></textarea>
+        <div class="composer-footer">
+          <span class="keyboard-hint"><kbd>Enter</kbd> to send</span>
+          <button id="send" class="send-button" type="submit">Send</button>
+        </div>
+      </form>
+    </main>
+
+    <template id="turn-template">
+      <article class="turn">
+        <p class="speaker">You</p>
+        <p class="asked-question"></p>
+        <p class="speaker">Proofolio</p>
+        <div class="reply"><p class="pending">Looking for an answer…</p></div>
+      </article>
+    </template>
+  </body>
+</html>
