@@ -1,11 +1,12 @@
+# Flowchart
+
 ```mermaid
 flowchart TD
-    Visitor["Website visitor's question"] --> Server["Server: authenticate and coordinate"]
-    Server -->|"Question and evidence"| Model["LLM: propose tools and draft response"]
-    Model -->|"Tool requests or structured response"| Server
-    Server -->|"Validate and dispatch requests"| Retrieval["Retrieval tools and corpus"]
-    Retrieval -->|"Passages and source IDs"| Server
-    Server -->|"Proposed response and trusted retrieval record"| Validator["Lean validator"]
-    Validator -->|"Accepted"| Answer["Display answer or abstention"]
-    Validator -->|"Rejected or error"| Fallback["Display error message"]
+    Visitor(["Visitor question"]) --> Web["Chat UI"]
+    Web <-->|"HTTP request<br/>HTTP response"| Server["Python server"]
+    Corpus["Portfolio corpus"] -->|"Lexical retrieval"| Server
+    Server <-->|"Send question + retrieved passages<br/>LLM drafts answer or abstention"| Model["LLM"]
+    Server <-->|"Send JSON + retrieved passage IDs<br/>Lean allows or rejects"| Validator["Lean validator"]
+    Web -->|"On success"| Answer(["Display answer or abstention"])
+    Web -->|"On error"| Fallback(["Display error message"])
 ```
