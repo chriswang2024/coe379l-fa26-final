@@ -1,13 +1,13 @@
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
-  color: #242522;
-  background: #f7f6f3;
-  --paper: #fff;
-  --line: #eaeaea;
-  --muted: #65645e;
-  --green: #346538;
-  --pale-green: #edf3ec;
+  color: #fff;
+  background: #000;
+  --paper: #141414;
+  --line: #393939;
+  --muted: #b8b8b8;
+  --green: #a9d8ab;
+  --pale-green: #243d27;
   --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
 }
 
@@ -120,13 +120,13 @@ main.chat-started {
   border: 0;
   border-radius: 4px;
   background: var(--pale-green);
-  color: #274e2a;
+  color: #d6f3d8;
   font: 0.8rem/1.7 "SF Mono", Menlo, monospace;
   vertical-align: baseline;
 }
 
 .citation:hover, .citation[aria-expanded="true"] {
-  background: #dae8d9;
+  background: #385b3b;
 }
 
 .source-panel {
@@ -150,7 +150,7 @@ main.chat-started {
 }
 
 .reply-error {
-  color: #9f2f2d;
+  color: #ff9e9a;
 }
 
 .composer {
@@ -185,23 +185,10 @@ main.chat-started {
 .composer-footer {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 10px;
   margin-top: 8px;
   padding-left: 6px;
-}
-
-.keyboard-hint {
-  color: var(--muted);
-  font-size: 0.8rem;
-}
-
-kbd {
-  padding: 2px 4px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: #f7f6f3;
-  font: 0.75rem "SF Mono", Menlo, monospace;
 }
 
 .send-button {
@@ -209,18 +196,19 @@ kbd {
   padding: 8px 16px;
   border: 0;
   border-radius: 6px;
-  background: #111;
-  color: #fff;
+  background: #fff;
+  color: #111;
   font-size: 0.875rem;
   font-weight: 600;
 }
 
 .send-button:hover {
-  background: #333;
+  background: #ddd;
 }
 
 .send-button:disabled {
   background: #65645e;
+  color: #fff;
   cursor: wait;
 }
 
