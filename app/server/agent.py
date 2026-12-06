@@ -47,7 +47,8 @@ def run_agent(
                 max_tokens=1000
             )
 
-        except (OpenAIError, RuntimeError):
+        except (OpenAIError, RuntimeError) as e:
+            print(f"model request failed: {type(e).__name__}: {e}")
             return _failed(trace, "model_request_failed")
 
         # parse and validate the proposed decision
