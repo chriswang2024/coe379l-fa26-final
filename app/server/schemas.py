@@ -1,5 +1,5 @@
-from typing import Literal
-from pydantic import BaseModel, ConfigDict, Field
+from typing import Annotated, Any, Literal
+from pydantic import BaseModel, ConfigDict, Field, TypeAdapter
 
 
 # individual passage from corpus
@@ -19,7 +19,7 @@ class RetrievalResult(BaseModel):
     score: float
 
 
-# question received from UI
+# question received from ui
 class ChatRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -40,25 +40,77 @@ class Paragraph(BaseModel):
     citations: list[str]
 
 
-# structured response from LLM
+# structured response from llm
 class ModelResponse(BaseModel):
     status: Literal["answer", "abstain"]
     paragraphs: list[Paragraph]
 
 
-# request sent to Lean checker
+# request sent to lean checker
 class CheckerRequest(BaseModel):
     response: ModelResponse
     retrieved_ids: list[str]
 
 
-# result returned by Lean checker
+# result returned by lean checker
 class CheckerResponse(BaseModel):
     allowed: bool
 
 
-# final response sent to UI
+# final response sent to ui
 class ChatResponse(BaseModel):
     status: Literal["answer", "abstain"]
     paragraphs: list[Paragraph]
     sources: list[Passage]
+
+
+# base model that rejects unexpected decision fields
+class DecisionModel(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+
+# decision requesting retrieval of supporting evidence
+class ToolCallDecision(DecisionModel):
+    kind: Literal["tool_call"]
+    tool: Literal["retrieve"]
+    arguments: RetrievalRequest
+
+
+# decision proposing a final answer or abstention
+class FinalDecision(DecisionModel):
+    kind: Literal["final"]
+    response: ModelResponse
+
+
+# distinguish decision types using the kind field
+AgentDecision = Annotated[
+    ToolCallDecision | FinalDecision,
+    Field(discriminator="kind")
+]
+
+
+# validate model output against the allowed decision types
+DecisionAdapter = TypeAdapter(AgentDecision)
+
+
+# result of an attempted tool call
+class ToolObservation(BaseModel):
+    ok: bool
+    tool: str
+    data: dict[str, Any] = Field(default_factory=dict)
+    error_code: str | None = None
+    message: str | None = None
+
+
+# record a tool decision and its resulting observation
+class TraceEvent(BaseModel):
+    step: int
+    decision: dict[str, Any]
+    observation: ToolObservation
+
+
+# record the proposed response, execution trace, and termination reason
+class AgentRun(BaseModel):
+    response: dict[str, Any] | None = None
+    trace: list[TraceEvent] = Field(default_factory=list)
+    termination_reason: str
