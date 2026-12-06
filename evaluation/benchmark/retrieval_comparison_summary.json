@@ -1,0 +1,25 @@
+{
+  "corpus_passages": 177,
+  "benchmark_questions": 30,
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "lexical": {
+    "retrieval_cases": 25,
+    "hit@1": 0.68,
+    "recall@1": 0.64,
+    "hit@3": 1.0,
+    "recall@3": 0.96,
+    "hit@5": 1.0,
+    "recall@5": 0.98,
+    "mean_latency_seconds": 0.0004996449779719114
+  },
+  "dense": {
+    "retrieval_cases": 25,
+    "hit@1": 1.0,
+    "recall@1": 0.9,
+    "hit@3": 1.0,
+    "recall@3": 0.92,
+    "hit@5": 1.0,
+    "recall@5": 0.98,
+    "mean_latency_seconds": 0.005433719968423247
+  }
+}

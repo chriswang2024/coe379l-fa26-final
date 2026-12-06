@@ -85,3 +85,53 @@ class LexicalRetriever:
             for index in order[:k]
             if scores[index] > 0
         ]
+
+class DenseRetriever:
+    def __init__(self, passages: list[Passage]):
+        from sentence_transformers import SentenceTransformer
+
+        self.passages = passages
+
+        # load the pretrained embedding model
+        self.embedding_model = SentenceTransformer(
+            "sentence-transformers/all-MiniLM-L6-v2",
+            device="cpu"
+        )
+
+        documents = [
+            f"{p.title} {p.section} {p.text}"
+            for p in passages
+        ]
+
+        # encode all passages into normalized vectors
+        self.dense_matrix = self.embedding_model.encode(
+            documents,
+            normalize_embeddings=True
+        )
+
+    def retrieve(
+        self, query: str, k: int = 3
+    ) -> list[RetrievalResult]:
+
+        if k <= 0:
+            return []
+
+        # encode the query into a normalized vector
+        query_vector = self.embedding_model.encode(
+            [query],
+            normalize_embeddings=True
+        )[0]
+
+        # calculate cosine similarity using normalized vectors
+        scores = self.dense_matrix @ query_vector
+
+        # rank passages by similarity
+        order = np.argsort(scores)[::-1]
+
+        return [
+            RetrievalResult(
+                passage=self.passages[index],
+                score=float(scores[index])
+            )
+            for index in order[:k]
+        ]

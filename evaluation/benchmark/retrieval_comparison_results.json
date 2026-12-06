@@ -1,0 +1,1516 @@
+{
+  "lexical": [
+    {
+      "id": "Q01",
+      "category": "direct",
+      "question": "What degree is Chris pursuing and when does he expect to graduate?",
+      "expected_evidence": [
+        "coursework.education.degree-and-honors"
+      ],
+      "retrieved_ids": [
+        "coursework.education.degree-and-honors",
+        "career_preferences.job-search.work-authorization",
+        "coursework.education.gpa-as-of-spring-2026",
+        "project.tetris-mspm0g3507.scope-status",
+        "coursework.coe379l.tool-call-schemas"
+      ],
+      "latency_seconds": 0.0013121671508997679,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q04",
+      "category": "direct",
+      "question": "What did Chris manufacture during the 2024 Summer Robotics Academy internship?",
+      "expected_evidence": [
+        "professional_experience.nasa-jsc.summer-robotics-academy"
+      ],
+      "retrieved_ids": [
+        "professional_experience.nasa-jsc.summer-robotics-academy",
+        "career_preferences.job-search.internship-format",
+        "career_preferences.job-search.relocation",
+        "career_preferences.job-search.availability",
+        "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation"
+      ],
+      "latency_seconds": 0.0005465829744935036,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q05",
+      "category": "direct",
+      "question": "How many students did Chris assist as a UT ECE tutor?",
+      "expected_evidence": [
+        "professional_experience.ece-tutor.overview"
+      ],
+      "retrieved_ids": [
+        "professional_experience.ece-tutor.overview",
+        "leadership_and_service.fig-mentor.overview",
+        "coursework.education.grades-fall-2024-spring-2025",
+        "leadership_and_service.robotics-outreach.vexiq-programming-lesson",
+        "coursework.education.contact"
+      ],
+      "latency_seconds": 0.0005150418728590012,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q07",
+      "category": "direct",
+      "question": "What was the sample size in Chris's accuracy-prime survey experiment?",
+      "expected_evidence": [
+        "project.accuracy-prime-experiment.results"
+      ],
+      "retrieved_ids": [
+        "project.accuracy-prime-experiment.overview",
+        "project.accuracy-prime-experiment.results",
+        "project.accuracy-prime-experiment.analysis-methods",
+        "career_preferences.job-search.languages",
+        "coursework.ece333t.career-preparation"
+      ],
+      "latency_seconds": 0.00048133404925465584,
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "recall": 0.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q08",
+      "category": "direct",
+      "question": "How much catalyst inventory did the platform Chris documented at Celanese support?",
+      "expected_evidence": [
+        "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation"
+      ],
+      "retrieved_ids": [
+        "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation",
+        "professional_experience.celanese-digital-manufacturing.role-overview",
+        "coursework.ece312h.inventory-crm",
+        "professional_experience.celanese-digital-manufacturing.sap-mii-dashboard",
+        "coursework.ece312h.customer-database"
+      ],
+      "latency_seconds": 0.00048362486995756626,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q09",
+      "category": "technical",
+      "question": "How did Chris's C++ interpreter store variables and evaluate expressions?",
+      "expected_evidence": [
+        "coursework.ece312h.interpreter"
+      ],
+      "retrieved_ids": [
+        "coursework.ece312h.interpreter",
+        "coursework.ece351k.continuous-distributions-and-bounds",
+        "professional_experience.hm-sales-advisor.overview",
+        "project.tetris-mspm0g3507.overview",
+        "project.steam-day-escape-room.software-and-vision"
+      ],
+      "latency_seconds": 0.0004731249064207077,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q10",
+      "category": "technical",
+      "question": "How did Chris handle noisy push-button inputs in his FPGA stopwatch, and what timing clocks did he generate?",
+      "expected_evidence": [
+        "project.stopwatch-timer-basys3.debounce-and-clocking"
+      ],
+      "retrieved_ids": [
+        "project.stopwatch-timer-basys3.debounce-and-clocking",
+        "coursework.ece316.course-overview",
+        "coursework.coe379l.structured-outputs",
+        "project.stopwatch-timer-basys3.overview",
+        "coursework.ece316.verilog-methods"
+      ],
+      "latency_seconds": 0.0004680419806391001,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q11",
+      "category": "technical",
+      "question": "What tradeoff did Chris's CAN bus star topology introduce for high-speed communication?",
+      "expected_evidence": [
+        "project.ism-can-bus-node.tradeoffs"
+      ],
+      "retrieved_ids": [
+        "project.ism-can-bus-node.tradeoffs",
+        "project.ism-can-bus-node.research",
+        "project.ism-can-bus-node.design",
+        "coursework.ece333t.course-overview",
+        "career_preferences.job-search.languages"
+      ],
+      "latency_seconds": 0.00046412483789026737,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q13",
+      "category": "technical",
+      "question": "How does Chris's Android app obtain forecasts and display temperatures?",
+      "expected_evidence": [
+        "project.android-weather-app.overview"
+      ],
+      "retrieved_ids": [
+        "project.android-weather-app.overview",
+        "project.android-weather-app.ai-summary",
+        "career_preferences.job-search.work-authorization",
+        "coursework.education.technical-skills-programming",
+        "career_preferences.job-search.languages"
+      ],
+      "latency_seconds": 0.00046583404764533043,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q14",
+      "category": "technical",
+      "question": "How did the LC-3b pipelined simulator handle register dependencies without forwarding?",
+      "expected_evidence": [
+        "project.pipelined-lc3b-simulator.fetch-and-decode"
+      ],
+      "retrieved_ids": [
+        "project.lc3b-simulator-toolchain.overview",
+        "project.pipelined-lc3b-simulator.overview",
+        "project.pipelined-lc3b-simulator.fetch-and-decode",
+        "project.pipelined-lc3b-simulator.testing",
+        "project.lc3b-simulator-toolchain.interrupts-exceptions"
+      ],
+      "latency_seconds": 0.00046074995771050453,
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "recall": 0.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q15",
+      "category": "multi_passage",
+      "question": "What did Chris work on during his 2022–2023 NASA high school internship and his 2024 NASA summer internship?",
+      "expected_evidence": [
+        "professional_experience.nasa-jsc.high-school-intern",
+        "professional_experience.nasa-jsc.summer-robotics-academy"
+      ],
+      "retrieved_ids": [
+        "professional_experience.nasa-jsc.high-school-intern",
+        "professional_experience.nasa-jsc.summer-robotics-academy",
+        "career_preferences.job-search.internship-format",
+        "professional_experience.nasa-jsc.ism-program",
+        "professional_experience.nasa-jsc.ism-logs-spring-2023"
+      ],
+      "latency_seconds": 0.0004791668616235256,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q16",
+      "category": "multi_passage",
+      "question": "What were the design and test results of Chris's robotics power distribution board?",
+      "expected_evidence": [
+        "project.ism-power-distribution.design",
+        "project.ism-power-distribution.prototyping-and-tests"
+      ],
+      "retrieved_ids": [
+        "project.ism-power-distribution.fabrication-and-assembly",
+        "project.ism-power-distribution.prototyping-and-tests",
+        "project.ism-power-distribution.design",
+        "project.ism-power-distribution.load-switch-test",
+        "project.ism-power-distribution.requirements"
+      ],
+      "latency_seconds": 0.00045533315278589725,
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "recall": 0.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q18",
+      "category": "multi_passage",
+      "question": "What did Chris personally implement in the Tetris project, and was two-board multiplayer confirmed?",
+      "expected_evidence": [
+        "project.tetris-mspm0g3507.contribution",
+        "project.tetris-mspm0g3507.scope-status"
+      ],
+      "retrieved_ids": [
+        "project.tetris-mspm0g3507.scope-status",
+        "project.tetris-mspm0g3507.pcb-design",
+        "project.tetris-mspm0g3507.proposal",
+        "project.tetris-mspm0g3507.overview",
+        "project.tetris-mspm0g3507.contribution"
+      ],
+      "latency_seconds": 0.0004561671521514654,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "3": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q19",
+      "category": "multi_passage",
+      "question": "What was the water-loss problem in Chris's Clear Lake proposal, and how would his sensors locate leaks?",
+      "expected_evidence": [
+        "project.acoustic-leak-detection-proposal.water-loss",
+        "project.acoustic-leak-detection-proposal.technical-approach"
+      ],
+      "retrieved_ids": [
+        "project.acoustic-leak-detection-proposal.problem-and-audience",
+        "project.acoustic-leak-detection-proposal.topic-selection",
+        "project.acoustic-leak-detection-proposal.water-loss",
+        "coursework.ece333t.annotated-bibliography",
+        "project.acoustic-leak-detection-proposal.rationale-and-limitations"
+      ],
+      "latency_seconds": 0.00045970804058015347,
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "recall": 0.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "id": "Q20",
+      "category": "multi_passage",
+      "question": "How did Chris measure motivated reasoning in his survey, and did the results support his hypotheses?",
+      "expected_evidence": [
+        "project.accuracy-prime-experiment.analysis-methods",
+        "project.accuracy-prime-experiment.results"
+      ],
+      "retrieved_ids": [
+        "project.accuracy-prime-experiment.overview",
+        "project.accuracy-prime-experiment.analysis-methods",
+        "project.accuracy-prime-experiment.results",
+        "coursework.coe379l.structured-outputs",
+        "coursework.cms345p.course-overview"
+      ],
+      "latency_seconds": 0.0004560828674584627,
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "recall": 0.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q21",
+      "category": "career_preferences",
+      "question": "Does Chris prefer an internship or co-op?",
+      "expected_evidence": [
+        "career_preferences.job-search.internship-format"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.internship-format",
+        "career_preferences.job-search.availability",
+        "career_preferences.job-search.work-authorization",
+        "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation",
+        "project.tetris-mspm0g3507.scope-status"
+      ],
+      "latency_seconds": 0.0004464578814804554,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q22",
+      "category": "career_preferences",
+      "question": "When is Chris available for an internship or co-op?",
+      "expected_evidence": [
+        "career_preferences.job-search.availability"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.internship-format",
+        "career_preferences.job-search.availability",
+        "career_preferences.job-search.references",
+        "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation",
+        "coursework.ece306.lab4-room-reservation"
+      ],
+      "latency_seconds": 0.0004449170082807541,
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "recall": 0.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q23",
+      "category": "career_preferences",
+      "question": "Would Chris consider moving permanently for a job?",
+      "expected_evidence": [
+        "career_preferences.job-search.relocation"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.relocation",
+        "career_preferences.job-search.languages",
+        "career_preferences.job-search.references",
+        "career_preferences.job-search.work-authorization",
+        "career_preferences.job-search.compensation"
+      ],
+      "latency_seconds": 0.00044441595673561096,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q24",
+      "category": "career_preferences",
+      "question": "Is Chris open to hybrid work and business travel?",
+      "expected_evidence": [
+        "career_preferences.job-search.work-arrangement-and-travel"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.work-arrangement-and-travel",
+        "career_preferences.job-search.relocation",
+        "career_preferences.job-search.internship-format",
+        "professional_experience.intuit-turbotax-product-expert.overview",
+        "professional_experience.nasa-jsc.ism-logs-spring-2023"
+      ],
+      "latency_seconds": 0.0004462499637156725,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q31",
+      "category": "career_preferences",
+      "question": "How does Chris prefer to discuss compensation?",
+      "expected_evidence": [
+        "career_preferences.job-search.compensation"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.compensation",
+        "career_preferences.job-search.work-authorization",
+        "project.tetris-mspm0g3507.scope-status",
+        "coursework.coe379l.tool-call-schemas",
+        "career_preferences.job-search.internship-format"
+      ],
+      "latency_seconds": 0.0004444580990821123,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q29",
+      "category": "partial",
+      "question": "What did Chris's SAP MII dashboard do, and exactly how much money did it save?",
+      "expected_evidence": [
+        "professional_experience.celanese-digital-manufacturing.sap-mii-dashboard"
+      ],
+      "retrieved_ids": [
+        "professional_experience.celanese-digital-manufacturing.sap-mii-dashboard",
+        "professional_experience.celanese-digital-manufacturing.smartsheet-intake-tracker",
+        "professional_experience.celanese-digital-manufacturing.role-overview",
+        "coursework.coe379l.structured-outputs",
+        "career_preferences.job-search.languages"
+      ],
+      "latency_seconds": 0.0004576249048113823,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q30",
+      "category": "partial",
+      "question": "How was the Tetris PCB designed, and what was its measured hardware demonstration performance?",
+      "expected_evidence": [
+        "project.tetris-mspm0g3507.pcb-design"
+      ],
+      "retrieved_ids": [
+        "project.tetris-mspm0g3507.pcb-design",
+        "coursework.education.technical-skills-hardware",
+        "project.tetris-mspm0g3507.scope-status",
+        "coursework.coe379l.benchmark-harness",
+        "project.ism-power-distribution.design"
+      ],
+      "latency_seconds": 0.0004540418740361929,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q33",
+      "category": "partial",
+      "question": "How did the CAN bus node perform in robot testing, and what was the measured result of a controlled fault-isolation test?",
+      "expected_evidence": [
+        "project.ism-can-bus-node.testing-and-use"
+      ],
+      "retrieved_ids": [
+        "project.ism-can-bus-node.testing-and-use",
+        "project.ism-can-bus-node.design",
+        "project.ism-can-bus-node.tradeoffs",
+        "project.ism-can-bus-node.lessons-and-next-steps",
+        "project.ism-can-bus-node.enclosure"
+      ],
+      "latency_seconds": 0.00046279095113277435,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q34",
+      "category": "partial",
+      "question": "What does Chris’s Android weather app display, and how many users downloaded it?",
+      "expected_evidence": [
+        "project.android-weather-app.overview"
+      ],
+      "retrieved_ids": [
+        "project.android-weather-app.ai-summary",
+        "project.android-weather-app.overview",
+        "career_preferences.job-search.work-authorization",
+        "coursework.education.technical-skills-programming",
+        "career_preferences.job-search.languages"
+      ],
+      "latency_seconds": 0.00045137503184378147,
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "recall": 0.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q35",
+      "category": "partial",
+      "question": "What did Chris implement in his FPGA stopwatch, and what was its measured timing error in parts per million?",
+      "expected_evidence": [
+        "project.stopwatch-timer-basys3.overview"
+      ],
+      "retrieved_ids": [
+        "coursework.ece316.course-overview",
+        "project.stopwatch-timer-basys3.debounce-and-clocking",
+        "project.stopwatch-timer-basys3.overview",
+        "coursework.ece316.verilog-methods",
+        "coursework.ece316.lab3-fpga-combinational"
+      ],
+      "latency_seconds": 0.0004617080558091402,
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "recall": 0.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    }
+  ],
+  "dense": [
+    {
+      "id": "Q01",
+      "category": "direct",
+      "question": "What degree is Chris pursuing and when does he expect to graduate?",
+      "expected_evidence": [
+        "coursework.education.degree-and-honors"
+      ],
+      "retrieved_ids": [
+        "coursework.education.degree-and-honors",
+        "coursework.education.gpa-as-of-spring-2026",
+        "career_preferences.job-search.availability",
+        "coursework.education.contact",
+        "professional_experience.ece-tutor.overview"
+      ],
+      "latency_seconds": 0.005934708984568715,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q04",
+      "category": "direct",
+      "question": "What did Chris manufacture during the 2024 Summer Robotics Academy internship?",
+      "expected_evidence": [
+        "professional_experience.nasa-jsc.summer-robotics-academy"
+      ],
+      "retrieved_ids": [
+        "professional_experience.nasa-jsc.summer-robotics-academy",
+        "professional_experience.nasa-jsc.high-school-intern",
+        "leadership_and_service.robotics-outreach.refereeing",
+        "leadership_and_service.robonauts118.2021-season",
+        "leadership_and_service.robonauts118.electrical"
+      ],
+      "latency_seconds": 0.00531662511639297,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q05",
+      "category": "direct",
+      "question": "How many students did Chris assist as a UT ECE tutor?",
+      "expected_evidence": [
+        "professional_experience.ece-tutor.overview"
+      ],
+      "retrieved_ids": [
+        "professional_experience.ece-tutor.overview",
+        "leadership_and_service.fig-mentor.overview",
+        "leadership_and_service.fig-mentor.community-building",
+        "leadership_and_service.fig-mentor.housing-and-resources",
+        "leadership_and_service.fig-mentor.expo-and-careers"
+      ],
+      "latency_seconds": 0.005486000096425414,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q07",
+      "category": "direct",
+      "question": "What was the sample size in Chris's accuracy-prime survey experiment?",
+      "expected_evidence": [
+        "project.accuracy-prime-experiment.results"
+      ],
+      "retrieved_ids": [
+        "project.accuracy-prime-experiment.results",
+        "project.accuracy-prime-experiment.overview",
+        "project.accuracy-prime-experiment.analysis-methods",
+        "project.cms344k-interview-project.proposal",
+        "project.cms344k-interview-project.requirements"
+      ],
+      "latency_seconds": 0.00566908298060298,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q08",
+      "category": "direct",
+      "question": "How much catalyst inventory did the platform Chris documented at Celanese support?",
+      "expected_evidence": [
+        "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation"
+      ],
+      "retrieved_ids": [
+        "professional_experience.celanese-digital-manufacturing.catalyst-platform-documentation",
+        "professional_experience.celanese-digital-manufacturing.smartsheet-intake-tracker",
+        "professional_experience.celanese-digital-manufacturing.role-overview",
+        "professional_experience.celanese-digital-manufacturing.react-prototype-implementation",
+        "professional_experience.celanese-digital-manufacturing.react-prototype-overview"
+      ],
+      "latency_seconds": 0.005509749986231327,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q09",
+      "category": "technical",
+      "question": "How did Chris's C++ interpreter store variables and evaluate expressions?",
+      "expected_evidence": [
+        "coursework.ece312h.interpreter"
+      ],
+      "retrieved_ids": [
+        "coursework.ece312h.interpreter",
+        "coursework.ece306.assembly",
+        "coursework.ece306.lab2-packed-unsigned",
+        "coursework.ece306.practice-exam-byte-sum",
+        "coursework.coe379l.lean-reading-exercises"
+      ],
+      "latency_seconds": 0.0053575411438941956,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q10",
+      "category": "technical",
+      "question": "How did Chris handle noisy push-button inputs in his FPGA stopwatch, and what timing clocks did he generate?",
+      "expected_evidence": [
+        "project.stopwatch-timer-basys3.debounce-and-clocking"
+      ],
+      "retrieved_ids": [
+        "project.stopwatch-timer-basys3.debounce-and-clocking",
+        "project.stopwatch-timer-basys3.overview",
+        "coursework.ece316.course-overview",
+        "coursework.ece306.interrupts",
+        "coursework.ece316.lab4-fsm-and-display"
+      ],
+      "latency_seconds": 0.005657333880662918,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q11",
+      "category": "technical",
+      "question": "What tradeoff did Chris's CAN bus star topology introduce for high-speed communication?",
+      "expected_evidence": [
+        "project.ism-can-bus-node.tradeoffs"
+      ],
+      "retrieved_ids": [
+        "project.ism-can-bus-node.tradeoffs",
+        "project.ism-can-bus-node.research",
+        "project.ism-can-bus-node.design",
+        "project.ism-can-bus-node.lessons-and-next-steps",
+        "project.ism-can-bus-node.testing-and-use"
+      ],
+      "latency_seconds": 0.005439500091597438,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q13",
+      "category": "technical",
+      "question": "How does Chris's Android app obtain forecasts and display temperatures?",
+      "expected_evidence": [
+        "project.android-weather-app.overview"
+      ],
+      "retrieved_ids": [
+        "project.android-weather-app.overview",
+        "project.android-weather-app.ai-summary",
+        "career_preferences.job-search.availability",
+        "career_preferences.job-search.references",
+        "project.steam-day-escape-room.software-and-vision"
+      ],
+      "latency_seconds": 0.005261458922177553,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q14",
+      "category": "technical",
+      "question": "How did the LC-3b pipelined simulator handle register dependencies without forwarding?",
+      "expected_evidence": [
+        "project.pipelined-lc3b-simulator.fetch-and-decode"
+      ],
+      "retrieved_ids": [
+        "project.pipelined-lc3b-simulator.fetch-and-decode",
+        "project.pipelined-lc3b-simulator.overview",
+        "project.lc3b-simulator-toolchain.overview",
+        "project.pipelined-lc3b-simulator.testing",
+        "project.lc3b-simulator-toolchain.virtual-memory-states"
+      ],
+      "latency_seconds": 0.0053502090740948915,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q15",
+      "category": "multi_passage",
+      "question": "What did Chris work on during his 2022–2023 NASA high school internship and his 2024 NASA summer internship?",
+      "expected_evidence": [
+        "professional_experience.nasa-jsc.high-school-intern",
+        "professional_experience.nasa-jsc.summer-robotics-academy"
+      ],
+      "retrieved_ids": [
+        "professional_experience.nasa-jsc.high-school-intern",
+        "professional_experience.nasa-jsc.ism-program",
+        "career_preferences.job-search.availability",
+        "professional_experience.nasa-jsc.summer-robotics-academy",
+        "professional_experience.nasa-jsc.ism-logs-spring-2023"
+      ],
+      "latency_seconds": 0.005416375119239092,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "3": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q16",
+      "category": "multi_passage",
+      "question": "What were the design and test results of Chris's robotics power distribution board?",
+      "expected_evidence": [
+        "project.ism-power-distribution.design",
+        "project.ism-power-distribution.prototyping-and-tests"
+      ],
+      "retrieved_ids": [
+        "project.ism-power-distribution.design",
+        "project.ism-power-distribution.fabrication-and-assembly",
+        "project.ism-power-distribution.requirements",
+        "project.ism-power-distribution.prototyping-and-tests",
+        "leadership_and_service.robonauts118.electrical"
+      ],
+      "latency_seconds": 0.005308000138029456,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "3": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q18",
+      "category": "multi_passage",
+      "question": "What did Chris personally implement in the Tetris project, and was two-board multiplayer confirmed?",
+      "expected_evidence": [
+        "project.tetris-mspm0g3507.contribution",
+        "project.tetris-mspm0g3507.scope-status"
+      ],
+      "retrieved_ids": [
+        "project.tetris-mspm0g3507.scope-status",
+        "project.tetris-mspm0g3507.proposal",
+        "project.tetris-mspm0g3507.overview",
+        "project.tetris-mspm0g3507.contribution",
+        "coursework.education.technical-skills-hardware"
+      ],
+      "latency_seconds": 0.005298332776874304,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "3": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q19",
+      "category": "multi_passage",
+      "question": "What was the water-loss problem in Chris's Clear Lake proposal, and how would his sensors locate leaks?",
+      "expected_evidence": [
+        "project.acoustic-leak-detection-proposal.water-loss",
+        "project.acoustic-leak-detection-proposal.technical-approach"
+      ],
+      "retrieved_ids": [
+        "project.acoustic-leak-detection-proposal.water-loss",
+        "coursework.ece333t.annotated-bibliography",
+        "project.acoustic-leak-detection-proposal.problem-and-audience",
+        "project.acoustic-leak-detection-proposal.topic-selection",
+        "project.acoustic-leak-detection-proposal.sources-and-outline"
+      ],
+      "latency_seconds": 0.005273291142657399,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "3": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "id": "Q20",
+      "category": "multi_passage",
+      "question": "How did Chris measure motivated reasoning in his survey, and did the results support his hypotheses?",
+      "expected_evidence": [
+        "project.accuracy-prime-experiment.analysis-methods",
+        "project.accuracy-prime-experiment.results"
+      ],
+      "retrieved_ids": [
+        "project.accuracy-prime-experiment.analysis-methods",
+        "project.accuracy-prime-experiment.overview",
+        "project.accuracy-prime-experiment.results",
+        "project.cms344k-interview-project.proposal",
+        "coursework.ece333t.task-force-contribution"
+      ],
+      "latency_seconds": 0.0051737078465521336,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 0.5
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q21",
+      "category": "career_preferences",
+      "question": "Does Chris prefer an internship or co-op?",
+      "expected_evidence": [
+        "career_preferences.job-search.internship-format"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.internship-format",
+        "career_preferences.job-search.availability",
+        "career_preferences.job-search.relocation",
+        "career_preferences.job-search.work-authorization",
+        "professional_experience.celanese-digital-manufacturing.role-overview"
+      ],
+      "latency_seconds": 0.005218082806095481,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q22",
+      "category": "career_preferences",
+      "question": "When is Chris available for an internship or co-op?",
+      "expected_evidence": [
+        "career_preferences.job-search.availability"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.availability",
+        "career_preferences.job-search.internship-format",
+        "career_preferences.job-search.relocation",
+        "professional_experience.nasa-jsc.high-school-intern",
+        "professional_experience.celanese-digital-manufacturing.role-overview"
+      ],
+      "latency_seconds": 0.005598375108093023,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q23",
+      "category": "career_preferences",
+      "question": "Would Chris consider moving permanently for a job?",
+      "expected_evidence": [
+        "career_preferences.job-search.relocation"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.relocation",
+        "career_preferences.job-search.availability",
+        "career_preferences.job-search.languages",
+        "career_preferences.job-search.work-arrangement-and-travel",
+        "career_preferences.job-search.work-authorization"
+      ],
+      "latency_seconds": 0.0053928750567138195,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q24",
+      "category": "career_preferences",
+      "question": "Is Chris open to hybrid work and business travel?",
+      "expected_evidence": [
+        "career_preferences.job-search.work-arrangement-and-travel"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.work-arrangement-and-travel",
+        "career_preferences.job-search.relocation",
+        "career_preferences.job-search.languages",
+        "career_preferences.job-search.availability",
+        "career_preferences.job-search.references"
+      ],
+      "latency_seconds": 0.00531062507070601,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q31",
+      "category": "career_preferences",
+      "question": "How does Chris prefer to discuss compensation?",
+      "expected_evidence": [
+        "career_preferences.job-search.compensation"
+      ],
+      "retrieved_ids": [
+        "career_preferences.job-search.compensation",
+        "career_preferences.job-search.references",
+        "career_preferences.job-search.languages",
+        "career_preferences.job-search.availability",
+        "career_preferences.job-search.relocation"
+      ],
+      "latency_seconds": 0.005143832881003618,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q29",
+      "category": "partial",
+      "question": "What did Chris's SAP MII dashboard do, and exactly how much money did it save?",
+      "expected_evidence": [
+        "professional_experience.celanese-digital-manufacturing.sap-mii-dashboard"
+      ],
+      "retrieved_ids": [
+        "professional_experience.celanese-digital-manufacturing.sap-mii-dashboard",
+        "professional_experience.celanese-digital-manufacturing.smartsheet-intake-tracker",
+        "professional_experience.celanese-digital-manufacturing.role-overview",
+        "professional_experience.hm-sales-advisor.overview",
+        "professional_experience.nasa-jsc.ism-logs-spring-2023"
+      ],
+      "latency_seconds": 0.00527149997651577,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q30",
+      "category": "partial",
+      "question": "How was the Tetris PCB designed, and what was its measured hardware demonstration performance?",
+      "expected_evidence": [
+        "project.tetris-mspm0g3507.pcb-design"
+      ],
+      "retrieved_ids": [
+        "project.tetris-mspm0g3507.pcb-design",
+        "project.tetris-mspm0g3507.contribution",
+        "project.tetris-mspm0g3507.proposal",
+        "project.tetris-mspm0g3507.overview",
+        "coursework.education.technical-skills-hardware"
+      ],
+      "latency_seconds": 0.005422999849542975,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q33",
+      "category": "partial",
+      "question": "How did the CAN bus node perform in robot testing, and what was the measured result of a controlled fault-isolation test?",
+      "expected_evidence": [
+        "project.ism-can-bus-node.testing-and-use"
+      ],
+      "retrieved_ids": [
+        "project.ism-can-bus-node.testing-and-use",
+        "project.ism-can-bus-node.research",
+        "project.ism-can-bus-node.tradeoffs",
+        "project.ism-can-bus-node.design",
+        "project.ism-can-bus-node.lessons-and-next-steps"
+      ],
+      "latency_seconds": 0.0058569160755723715,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q34",
+      "category": "partial",
+      "question": "What does Chris’s Android weather app display, and how many users downloaded it?",
+      "expected_evidence": [
+        "project.android-weather-app.overview"
+      ],
+      "retrieved_ids": [
+        "project.android-weather-app.overview",
+        "project.android-weather-app.ai-summary",
+        "coursework.ece333t.task-force-contribution",
+        "leadership_and_service.community-service.presidents-award",
+        "project.steam-day-escape-room.software-and-vision"
+      ],
+      "latency_seconds": 0.005482666892930865,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "id": "Q35",
+      "category": "partial",
+      "question": "What did Chris implement in his FPGA stopwatch, and what was its measured timing error in parts per million?",
+      "expected_evidence": [
+        "project.stopwatch-timer-basys3.overview"
+      ],
+      "retrieved_ids": [
+        "project.stopwatch-timer-basys3.overview",
+        "project.stopwatch-timer-basys3.debounce-and-clocking",
+        "coursework.ece316.course-overview",
+        "coursework.ece319h.lab6-string-conversion",
+        "coursework.ece306.interrupts"
+      ],
+      "latency_seconds": 0.005693208193406463,
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "3": {
+          "hit": 1,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "recall": 1.0
+        }
+      }
+    }
+  ]
+}
