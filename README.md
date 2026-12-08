@@ -46,7 +46,7 @@ lake build
 cd ..
 ```
 
-### Configure a LLM
+### Configure an LLM
 Set these variables in your terminal:
 ```bash
 export LLM_BASE_URL="<your OpenAI-compatible API base URL>"
