@@ -5,11 +5,8 @@ You want to communicate your past coursework, projects, and experiences. Proofol
 
 Proofolio is a portfolio assistant designed to answer questions about a person's background, such as projects and experience, using details about that person's portfolio. Proofolio gives visitors the ability to have a conversation about the owner's portfolio, without the delay of emails, follow-ups, or long documents to parse.
 
-> **"What experience does Chris have with Verilog?"**
-> Answer: Chris lists Verilog as one of his programming and software skills on his résumé. He gained practical Verilog experience through ECE 316 (Digital Logic Design), where he worked on designs across structural, dataflow, and behavioral modeling styles in Labs 2 through 6. Specific projects and lab work involving Verilog include:
-> - Building a 4-to-1 multiplexer in structural and behavioral Verilog with testbenches and simulation waveforms in Lab 2.
-> - Designing a BCD-to-seven-segment decoder for the Basys 3 FPGA using structural Verilog built from gate primitives, along with a structural AND gate design, testbenches, and FPGA board constraint files in Lab 3.
-> - Building a 4-bit ripple-carry adder from full-adder modules and a 4-bit carry-lookahead adder in Verilog, complete with testbenches, simulation waveforms, gate-level schematics, and delay trade-off analysis in Lab 5.
+> **"What experience does Chris have with C++?" Answer:**
+> Chris lists C++ among his programming and software skills on his résumé. He has applied C++ across several projects and coursework assignments, including building a Tetris game and a separate C++ engine prototype for an ECE 319H final project, writing Arduino C++ firmware combined with Python for a Celanese escape room project, developing a C++ interpreter for a small blip-file language in ECE 312H, and extending a C++ customer and inventory program with a CustomerDB class during ECE 312H.
 
 Proofolio looks for relevant chunks of the portfolio and uses them to prepare an evidence-based answer.
 

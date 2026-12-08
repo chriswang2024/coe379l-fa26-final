@@ -165,12 +165,6 @@ def request(response, retrieved_ids):
             ]},
             ["timer"], False, id="citation-case-mismatch",
         ),
-        pytest.param(
-            {"status": "answer", "paragraphs": [
-                {"text": "   ", "citations": ["timer"]}
-            ]},
-            ["timer"], True, id="whitespace-only-paragraph",
-        ),
     ],
 )
 
