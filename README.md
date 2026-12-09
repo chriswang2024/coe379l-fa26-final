@@ -8,7 +8,7 @@ Proofolio is a portfolio assistant designed to answer questions about a person's
 > **"What experience does Chris have with C++?" Answer:**
 > Chris lists C++ among his programming and software skills on his résumé. He has applied C++ across several projects and coursework assignments, including building a Tetris game and a separate C++ engine prototype for an ECE 319H final project, writing Arduino C++ firmware combined with Python for a Celanese escape room project, developing a C++ interpreter for a small blip-file language in ECE 312H, and extending a C++ customer and inventory program with a CustomerDB class during ECE 312H.
 
-Proofolio looks for relevant chunks of the portfolio and uses them to prepare an evidence-based answer.
+Proofolio retrieves relevant passages from the portfolio and uses an LLM to generate an answer with citations or abstain when there is insufficient evidence. A Lean checker validates the response structure and ensures that all citations refer to passages retrieved during the current request. 
 
 ## Run locally
 Proofolio runs a Python web server, a browser interface (the UI), and a Lean checker on your local machine. To generate answers, you need access to an OpenAI-compatible chat completions API.
